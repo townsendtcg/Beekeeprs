@@ -10,9 +10,9 @@
       "pa": 1163.5,
       "apw": 13,
       "apl": 68,
-      "score": 0.2687,
+      "score": 0.2662,
       "xw": 1.4444,
-      "strength": 105.14,
+      "strength": 105.41,
       "luck": -0.4444,
       "rank": 10
     },
@@ -24,9 +24,9 @@
       "pa": 960.74,
       "apw": 36,
       "apl": 45,
-      "score": 0.4865,
+      "score": 0.4825,
       "xw": 4.0,
-      "strength": 103.9,
+      "strength": 103.64,
       "luck": 2.0,
       "rank": 5
     },
@@ -38,9 +38,9 @@
       "pa": 973.9,
       "apw": 40,
       "apl": 41,
-      "score": 0.4392,
+      "score": 0.4709,
       "xw": 4.4444,
-      "strength": 98.09,
+      "strength": 112.4,
       "luck": -0.4444,
       "rank": 6
     },
@@ -52,11 +52,11 @@
       "pa": 1068.62,
       "apw": 26,
       "apl": 55,
-      "score": 0.4178,
+      "score": 0.4208,
       "xw": 2.8889,
-      "strength": 117.14,
+      "strength": 118.85,
       "luck": 1.1111,
-      "rank": 8
+      "rank": 7
     },
     "Butter Boys": {
       "w": 6,
@@ -66,11 +66,11 @@
       "pa": 1012.72,
       "apw": 51,
       "apl": 30,
-      "score": 0.612,
+      "score": 0.585,
       "xw": 5.6667,
-      "strength": 125.17,
+      "strength": 114.4,
       "luck": 0.3333,
-      "rank": 3
+      "rank": 4
     },
     "The Meatsticks": {
       "w": 5,
@@ -80,11 +80,11 @@
       "pa": 975.46,
       "apw": 52,
       "apl": 29,
-      "score": 0.5932,
+      "score": 0.595,
       "xw": 5.7778,
-      "strength": 136.68,
+      "strength": 136.64,
       "luck": -0.7778,
-      "rank": 4
+      "rank": 3
     },
     "Trust the process": {
       "w": 4,
@@ -94,11 +94,11 @@
       "pa": 1022.42,
       "apw": 39,
       "apl": 42,
-      "score": 0.4305,
+      "score": 0.4111,
       "xw": 4.3333,
-      "strength": 102.74,
+      "strength": 96.46,
       "luck": -0.3333,
-      "rank": 7
+      "rank": 8
     },
     "Im so over this": {
       "w": 2,
@@ -108,9 +108,9 @@
       "pa": 1061.9,
       "apw": 21,
       "apl": 60,
-      "score": 0.297,
+      "score": 0.3077,
       "xw": 2.3333,
-      "strength": 98.7,
+      "strength": 104.62,
       "luck": -0.3333,
       "rank": 9
     },
@@ -122,9 +122,9 @@
       "pa": 1091.76,
       "apw": 58,
       "apl": 23,
-      "score": 0.6613,
+      "score": 0.6643,
       "xw": 6.4444,
-      "strength": 137.73,
+      "strength": 138.11,
       "luck": -0.4444,
       "rank": 2
     },
@@ -136,9 +136,9 @@
       "pa": 1127.26,
       "apw": 69,
       "apl": 12,
-      "score": 0.7751,
+      "score": 0.7777,
       "xw": 7.6667,
-      "strength": 145.17,
+      "strength": 144.93,
       "luck": -0.6667,
       "rank": 1
     }
@@ -146,7 +146,7 @@
   "optimal": {
     "Mr. Facilitator :(": {
       "actual": 108.56,
-      "best": 179.08
+      "best": 180.88
     },
     "Trust the process": {
       "actual": 54.9,
@@ -188,52 +188,52 @@
   "preview": [
     {
       "Mr. Facilitator :(": {
-        "proj": 97.3,
-        "ml": "+253"
+        "proj": 112.4,
+        "ml": "-111"
       },
       "Yugi (Offline until 2029)": {
-        "proj": 116.8,
-        "ml": "-253"
+        "proj": 110.1,
+        "ml": "+111"
       }
     },
     {
       "Health & Wellness": {
-        "proj": 101.4,
-        "ml": "+104"
+        "proj": 95.8,
+        "ml": "+237"
       },
       "Trust the process": {
-        "proj": 102.3,
-        "ml": "-104"
+        "proj": 114.0,
+        "ml": "-237"
       }
     },
     {
       "EZ-Bee-Z": {
-        "proj": 102.5,
-        "ml": "-146"
+        "proj": 111.7,
+        "ml": "-195"
       },
       "Im so over this": {
-        "proj": 94.4,
-        "ml": "+146"
+        "proj": 97.6,
+        "ml": "+195"
       }
     },
     {
       "KINGS LANDING 🏆": {
-        "proj": 137.7,
-        "ml": "+142"
+        "proj": 130.2,
+        "ml": "+501"
       },
       "The Fellowship": {
-        "proj": 145.2,
-        "ml": "-142"
+        "proj": 163.1,
+        "ml": "-501"
       }
     },
     {
       "Butter Boys": {
-        "proj": 117.9,
-        "ml": "+238"
+        "proj": 112.5,
+        "ml": "+131"
       },
       "The Meatsticks": {
-        "proj": 136.1,
-        "ml": "-238"
+        "proj": 118.2,
+        "ml": "-131"
       }
     }
   ]
