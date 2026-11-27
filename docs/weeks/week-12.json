@@ -10,9 +10,9 @@
       "pa": 1398.22,
       "apw": 22,
       "apl": 77,
-      "score": 0.2623,
+      "score": 0.262,
       "xw": 2.4444,
-      "strength": 98.0,
+      "strength": 98.28,
       "luck": -0.4444,
       "rank": 10
     },
@@ -24,9 +24,9 @@
       "pa": 1127.42,
       "apw": 44,
       "apl": 55,
-      "score": 0.5307,
+      "score": 0.5318,
       "xw": 4.8889,
-      "strength": 129.65,
+      "strength": 129.46,
       "luck": 3.1111,
       "rank": 5
     },
@@ -38,11 +38,11 @@
       "pa": 1235.2,
       "apw": 42,
       "apl": 57,
-      "score": 0.417,
+      "score": 0.4431,
       "xw": 4.6667,
-      "strength": 115.03,
+      "strength": 124.38,
       "luck": -0.6667,
-      "rank": 7
+      "rank": 6
     },
     "Yugi (Offline until 2029)": {
       "w": 5,
@@ -52,11 +52,11 @@
       "pa": 1286.98,
       "apw": 35,
       "apl": 64,
-      "score": 0.4402,
+      "score": 0.4427,
       "xw": 3.8889,
-      "strength": 124.93,
+      "strength": 125.4,
       "luck": 1.1111,
-      "rank": 6
+      "rank": 7
     },
     "Butter Boys": {
       "w": 7,
@@ -66,11 +66,11 @@
       "pa": 1272.6,
       "apw": 60,
       "apl": 39,
-      "score": 0.5776,
+      "score": 0.5463,
       "xw": 6.6667,
-      "strength": 127.87,
+      "strength": 115.92,
       "luck": 0.3333,
-      "rank": 3
+      "rank": 4
     },
     "The Meatsticks": {
       "w": 6,
@@ -80,11 +80,11 @@
       "pa": 1196.86,
       "apw": 62,
       "apl": 37,
-      "score": 0.5752,
+      "score": 0.5728,
       "xw": 6.8889,
-      "strength": 136.0,
+      "strength": 134.32,
       "luck": -0.8889,
-      "rank": 4
+      "rank": 3
     },
     "Trust the process": {
       "w": 4,
@@ -94,9 +94,9 @@
       "pa": 1239.84,
       "apw": 42,
       "apl": 57,
-      "score": 0.4132,
+      "score": 0.4085,
       "xw": 4.6667,
-      "strength": 119.35,
+      "strength": 117.37,
       "luck": -0.6667,
       "rank": 8
     },
@@ -108,9 +108,9 @@
       "pa": 1255.74,
       "apw": 30,
       "apl": 69,
-      "score": 0.3313,
+      "score": 0.3367,
       "xw": 3.3333,
-      "strength": 106.55,
+      "strength": 108.65,
       "luck": -0.3333,
       "rank": 9
     },
@@ -122,9 +122,9 @@
       "pa": 1349.5,
       "apw": 71,
       "apl": 28,
-      "score": 0.6278,
+      "score": 0.6275,
       "xw": 7.8889,
-      "strength": 129.95,
+      "strength": 129.23,
       "luck": -0.8889,
       "rank": 2
     },
@@ -136,9 +136,9 @@
       "pa": 1363.82,
       "apw": 87,
       "apl": 12,
-      "score": 0.8035,
+      "score": 0.8072,
       "xw": 9.6667,
-      "strength": 154.82,
+      "strength": 154.81,
       "luck": -0.6667,
       "rank": 1
     }
@@ -188,52 +188,52 @@
   "preview": [
     {
       "EZ-Bee-Z": {
-        "proj": 96.6,
-        "ml": "+115"
+        "proj": 97.7,
+        "ml": "+349"
       },
       "Mr. Facilitator(Poop Era)": {
-        "proj": 99.6,
-        "ml": "-115"
+        "proj": 123.6,
+        "ml": "-349"
       }
     },
     {
       "Health & Wellness": {
-        "proj": 129.6,
-        "ml": "-129"
+        "proj": 141.4,
+        "ml": "-278"
       },
       "KINGS LANDING 🏆": {
-        "proj": 124.2,
-        "ml": "+129"
+        "proj": 120.0,
+        "ml": "+278"
       }
     },
     {
       "Yugi (Offline until 2029)": {
-        "proj": 124.9,
-        "ml": "+142"
+        "proj": 124.6,
+        "ml": "+129"
       },
       "The Meatsticks": {
-        "proj": 132.4,
-        "ml": "-142"
+        "proj": 129.9,
+        "ml": "-129"
       }
     },
     {
       "Butter Boys": {
-        "proj": 110.4,
-        "ml": "+145"
+        "proj": 107.8,
+        "ml": "+200"
       },
       "Trust the process": {
-        "proj": 118.2,
-        "ml": "-145"
+        "proj": 122.5,
+        "ml": "-200"
       }
     },
     {
       "Im so over this": {
-        "proj": 99.9,
-        "ml": "+1493"
+        "proj": 91.4,
+        "ml": "+4787"
       },
       "The Fellowship": {
-        "proj": 152.0,
-        "ml": "-1493"
+        "proj": 160.9,
+        "ml": "-4787"
       }
     }
   ]
