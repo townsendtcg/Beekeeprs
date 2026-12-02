@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Serendipitous Beekeeprs: Week 13</title>
+<meta property="og:title" content="Serendipitous Beekeeprs: Week 13">
+<meta property="og:description" content="Power rankings, Week 12 recap, bench pain, luck meter and Week 13 moneylines.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐝</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --honey:#F5B51B; --comb:#FFE08A; --ink:#2E1C0C; --wax:#FFFDF7; --card:#FFF8E4; --line:#E7D7A8;
+  --up:#2F7D4A; --down:#A8321E; --muted:#6B5536;
+  box-sizing:border-box; padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --wax:#1F160C; --card:#2A1E10; --ink:#FFF3D6; --line:#4A3719; --muted:#CDB68C; --comb:#3A2A10; --up:#6FD08F; --down:#FF8A73;}}
+:root[data-theme="dark"]{--wax:#1F160C; --card:#2A1E10; --ink:#FFF3D6; --line:#4A3719; --muted:#CDB68C; --comb:#3A2A10; --up:#6FD08F; --down:#FF8A73;}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 3.5rem);scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--wax);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--honey);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+header{background:var(--honey);color:#2E1C0C;padding:calc(env(safe-area-inset-top,0px) + 2rem) 1.25rem 3.25rem;
+  clip-path:polygon(0 0,100% 0,100% calc(100% - 1.5rem),75% 100%,50% calc(100% - 1.5rem),25% 100%,0 calc(100% - 1.5rem))}
+.wrap{max-width:46rem;margin:0 auto}
+.toprow{display:flex;align-items:center;gap:.5rem;margin:0 0 .4rem}
+header p.league{margin:0;font-weight:700;margin-right:auto}
+header h1{font-size:clamp(2.6rem,11vw,5.2rem);font-weight:800;letter-spacing:-.03em}
+header p.intro{max-width:34rem;margin:.8rem 0 0;font-size:1.05rem}
+ol.stories{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:.6rem}
+ol.stories li{background:#FFF4CC;border-radius:6px;padding:.7rem .9rem;display:grid;gap:.1rem;color:#2E1C0C}
+ol.stories b{font:800 1.05rem "Bricolage Grotesque",sans-serif}
+@media (min-width:640px){ol.stories{grid-template-columns:1fr 1fr}}
+
+nav.top{position:sticky;top:0;z-index:5;background:var(--wax);border-bottom:1px solid var(--line);
+  padding:env(safe-area-inset-top,0px) 0 0}
+nav.top .wrap{display:flex;justify-content:space-between;gap:.1rem;padding:.4rem .75rem;overflow-x:auto;scrollbar-width:none}
+nav.top a{text-decoration:none;font-weight:700;font-size:.9rem;padding:.4rem .35rem;border-radius:4px;white-space:nowrap}
+nav.top a:hover{background:var(--comb)}
+.wk{position:relative}
+.wk select{font:inherit;font-weight:700;font-size:.9rem;background:#FFF4CC;color:#2E1C0C;border:1px solid #C98F00;border-radius:4px;padding:.3rem .4rem}
+a.latest{font-weight:700;font-size:.9rem;color:#2E1C0C;background:#FFF4CC;border:1px solid #C98F00;border-radius:4px;padding:.3rem .55rem;text-decoration:none}
+
+main{max-width:46rem;margin:0 auto;padding:.5rem 1.25rem 4rem}
+section{margin-top:2.75rem}
+h2{font-size:1.9rem;font-weight:800;margin-bottom:.4rem}
+.sub{color:var(--muted);margin:0 0 1.1rem;max-width:40rem;font-size:.95rem}
+
+/* avatars */
+.av{--s:2.4rem;position:relative;flex:none;width:var(--s);height:var(--s);border-radius:50%;background:var(--tc);
+  color:#fff;display:inline-grid;place-items:center;font:800 .85rem "Bricolage Grotesque",sans-serif;
+  box-shadow:0 0 0 2px var(--wax),0 0 0 4px var(--tc);overflow:hidden}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.av.sm{--s:1.6rem;font-size:.6rem;box-shadow:0 0 0 2px var(--tc);margin-right:.45rem;vertical-align:middle}
+.who{display:flex;align-items:center;gap:.7rem;min-width:0}
+.nm{display:grid;min-width:0}
+.nm b{font-size:1.05rem;line-height:1.2}
+small{color:var(--muted);font-weight:400;font-size:.82rem}
+
+/* rankings */
+ol.ranks{list-style:none;margin:0;padding:0}
+.rank{display:grid;grid-template-columns:2.8rem 1fr;gap:.9rem;padding:1rem 0;border-top:1px solid var(--line)}
+.cell{width:2.8rem;height:3.15rem;background:var(--comb);color:var(--ink);display:grid;place-items:center;
+  clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);font:800 1.25rem "Bricolage Grotesque",sans-serif}
+.rank:nth-child(-n+3) .cell{background:var(--honey);color:#2E1C0C}
+.rhead{display:flex;align-items:center;gap:.6rem}
+.mv{font-weight:700;font-size:.85rem;margin-left:auto;white-space:nowrap}
+.up{color:var(--up)} .down{color:var(--down)} .same{color:var(--muted)}
+.rbody p{margin:.35rem 0 0}
+.stats{font-size:.9rem;color:var(--muted)} .stats b{color:var(--ink)}
+
+/* recap */
+.toggle{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-bottom:1rem}
+.toggle button{font:inherit;font-weight:700;font-size:.9rem;background:none;color:var(--ink);border:0;padding:.45rem .8rem;cursor:pointer}
+.toggle button[aria-pressed="true"]{background:var(--honey);color:#2E1C0C}
+.game{background:var(--card);border-radius:8px;padding:1rem;margin-bottom:.8rem}
+.side{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.3rem .8rem;padding:.3rem 0}
+.side .bar{grid-column:1/-1;height:6px;background:var(--line);border-radius:3px;overflow:hidden}
+.side .bar i{display:block;height:100%;background:var(--tc);transition:width .4s ease}
+.sc{font:800 1.5rem "Bricolage Grotesque",sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap}
+.wtag{visibility:hidden;font-size:.75rem;color:var(--up);margin-right:.35rem;vertical-align:middle}
+.side.win .wtag{visibility:visible}
+.tops{color:var(--muted);font-size:.9rem;margin:.5rem 0 .2rem}
+.game p{margin:.35rem 0 0}
+.bestnote{display:none;font-weight:700}
+.best .bestnote{display:block}
+.best .game.flip{box-shadow:inset 4px 0 0 var(--down)}
+
+/* awards */
+dl.awards{display:grid;grid-template-columns:repeat(auto-fill,minmax(12.5rem,1fr));gap:.6rem;margin:1.6rem 0 0}
+.award{background:var(--comb);border-radius:6px;padding:.7rem .85rem}
+.award dt{font:800 1rem "Bricolage Grotesque",sans-serif}
+.award dd{margin:.15rem 0 0}
+
+/* bench pain */
+ul.pain{list-style:none;margin:0;padding:0}
+ul.pain li{padding:.85rem 0;border-top:1px solid var(--line)}
+ul.pain li.bad{box-shadow:inset 4px 0 0 var(--down);padding-left:.8rem}
+.ph{display:flex;align-items:center;justify-content:space-between;gap:.8rem}
+.lost{display:grid;text-align:right}
+.lost b{font:800 1.4rem "Bricolage Grotesque",sans-serif;font-variant-numeric:tabular-nums;line-height:1}
+ul.pain p{margin:.45rem 0 0}
+.verdict{font-weight:700}
+li.bad .verdict{color:var(--down)}
+/* luck */
+ul.luck{list-style:none;margin:0;padding:0}
+ul.luck li{display:grid;grid-template-columns:minmax(0,1fr) 7rem;grid-template-areas:"who lk" "meter meter";gap:.4rem .8rem;padding:.8rem 0;border-top:1px solid var(--line)}
+ul.luck .who{grid-area:who} .lk{grid-area:lk;text-align:right;display:grid}
+.meter{grid-area:meter;position:relative;height:10px;background:var(--line);border-radius:5px}
+.meter::after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:2px;background:var(--muted)}
+.meter i{position:absolute;top:0;bottom:0;border-radius:5px}
+.meter i.pos{background:var(--up)} .meter i.neg{background:var(--down)}
+
+/* game day */
+.gd{background:var(--card);border-radius:8px;padding:1rem;margin-bottom:.8rem;border-top:4px solid var(--tc)}
+.gdh{display:flex;align-items:center;gap:.6rem}
+.vs{flex:1;text-align:center;font:800 1.05rem "Bricolage Grotesque",sans-serif;line-height:1.25}
+.vs i{font-style:normal;color:var(--muted);font-weight:500;font-size:.85rem;margin:0 .15rem}
+.gd .tag{margin:.7rem 0 0!important}
+.gdpick{margin:.6rem 0 0;font-size:1.05rem}
+.gdpick span{color:var(--muted);font-size:.88rem;margin-left:.25rem}
+.gd p{margin:.4rem 0 0}
+
+/* preview */
+.pick{padding:1rem 0;border-top:1px solid var(--line)}
+.pick p{margin:.4rem 0 0}
+.tag{font:800 1rem "Bricolage Grotesque",sans-serif;color:var(--down);margin:0 0 .3rem!important}
+.oline{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:.8rem;align-items:center;padding:.3rem 0}
+.ml{font:800 1.35rem "Bricolage Grotesque",sans-serif;font-variant-numeric:tabular-nums;min-width:4.5ch;text-align:right}
+.pj{color:var(--muted);font-size:.85rem;min-width:7.5ch;text-align:right}
+.q{font-size:.88rem;color:var(--muted)}
+@media (max-width:440px){.oline{grid-template-columns:minmax(0,1fr) auto}.pj{grid-column:1/-1;text-align:left;padding-left:3.1rem}}
+footer{max-width:46rem;margin:0 auto;padding:0 1.25rem 3rem;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="toprow"><p class="league">Serendipitous Beekeeprs</p><label class="wk"><span class="sr">Choose week</span><select onchange="location.href=this.value"><option value="week-2.html">Week 2</option><option value="week-3.html">Week 3</option><option value="week-4.html">Week 4</option><option value="week-5.html">Week 5</option><option value="week-6.html">Week 6</option><option value="week-7.html">Week 7</option><option value="week-8.html">Week 8</option><option value="week-9.html">Week 9</option><option value="week-10.html">Week 10</option><option value="week-11.html">Week 11</option><option value="week-12.html">Week 12</option><option value="week-13.html" selected>Week 13</option></select></label></div>
+  <h1>Week 13</h1>
+  <p class="intro">Week 12 is in the books. Here&#x27;s where everybody stands heading into Week 13.</p>
+  <ol class="stories"><li><b>Wrong place, wrong time</b><span>Im so over this put up the 3rd best score of the week (124.74) and still lost.</span></li><li><b>Fraud watch</b><span>Health &amp; Wellness is 9-3 with a 49-59 all-play record.</span></li><li><b>Up next</b><span>EZ-Bee-Z vs The Meatsticks. The Meatsticks -186, EZ-Bee-Z +186.</span></li></ol>
+</div></header>
+<nav class="top" aria-label="Sections"><div class="wrap">
+  <a href="#rankings">Ranks</a><a href="#recap">Recap</a><a href="#bench">Bench</a><a href="#luck">Luck</a><a href="#preview">Odds</a>
+</div></nav>
+<main>
+  
+  <section id="rankings">
+    <h2>Power rankings</h2>
+    <p class="sub">25% all-play win rate, 25% scoring (last 3 weeks count double), 20% actual win rate, 20% projected strength for Week 13, 10% points against (a tougher schedule gets a small bump). Projected strength is the best lineup each full roster can field this week, so byes and injuries count and a team getting healthy gets credit.</p>
+    <ol class="ranks">
+    <li class="rank" style="--tc:#9C6644">
+      <div class="cell"><span>1</span></div>
+      <div class="rbody">
+        <div class="rhead"><span class="who"><span class="av md" style="--tc:#9C6644" aria-hidden="true"><span>TF</span><img src="https://sleepercdn.com/avatars/thumbs/22b89c1f067ebca743f3802fe0daa1f8" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>The Fellowship</b><small>Yaak</small></span></span><span class="mv same">No change</span></div>
+        <p class="stats"><b>10-2</b> &middot; 1785.84 PF &middot; all-play 95-13 &middot; Wk 13 full strength 145.7</p>
+        <p>Scoring well enough to have a better record. The schedule has not been kind.</p>
+      </div>
+    </li>
+    <li class="rank" style="--tc:#3D5A80">
+      <div class="cell"><span>2</span></div>
+      <div class="rbody">
+        <div class="rhead"><span class="who"><span class="av md" style="--tc:#3D5A80" aria-hidden="true"><span>KL</span><img src="https://sleepercdn.com/uploads/e6464c70284f5eb41ca9d2af33f6fd13.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>KINGS LANDING 🏆</b><small>ATowns</small></span></span><span class="mv same">No change</span></div>
+        <p class="stats"><b>7-5</b> &middot; 1506.44 PF &middot; all-play 71-37 &middot; Wk 13 full strength 138.6</p>
+        <p>Scoring well enough to have a better record. The schedule has not been kind.</p>
+      </div>
+    </li>
+    <li class="rank" style="--tc:#2E933C">
+      <div class="cell"><span>3</span></div>
+      <div class="rbody">
+        <div class="rhead"><span class="who"><span class="av md" style="--tc:#2E933C" aria-hidden="true"><span>TM</span><img src="https://sleepercdn.com/uploads/6bf38c0231a1bac8e3cdf7794b815490.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>The Meatsticks</b><small>Bigmeatstick</small></span></span><span class="mv same">No change</span></div>
+        <p class="stats"><b>7-5</b> &middot; 1457.14 PF &middot; all-play 66-42 &middot; Wk 13 full strength 118.2</p>
+        <p>The record matches the scoring. No complaints and no excuses.</p>
+      </div>
+    </li>
+    <li class="rank" style="--tc:#00798C">
+      <div class="cell"><span>4</span></div>
+      <div class="rbody">
+        <div class="rhead"><span class="who"><span class="av md" style="--tc:#00798C" aria-hidden="true"><span>HW</span><img src="https://sleepercdn.com/uploads/c0091d5b8d6d472d5ea495b0c50d2f41.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Health &amp; Wellness</b><small>Lilsteazy21</small></span></span><span class="mv up">Up 1</span></div>
+        <p class="stats"><b>9-3</b> &middot; 1363.16 PF &middot; all-play 49-59 &middot; Wk 13 full strength 119.0</p>
+        <p>The record is running ahead of the scoring. An all-play mark of 49-59 says some of those wins were gifts.</p>
+      </div>
+    </li>
+    <li class="rank" style="--tc:#6A4C93">
+      <div class="cell"><span>5</span></div>
+      <div class="rbody">
+        <div class="rhead"><span class="who"><span class="av md" style="--tc:#6A4C93" aria-hidden="true"><span>BB</span><img src="https://sleepercdn.com/uploads/38fff59c5a1500586a8a938259a7abd4.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Butter Boys</b><small>CaptButter</small></span></span><span class="mv down">Down 1</span></div>
+        <p class="stats"><b>7-5</b> &middot; 1478.78 PF &middot; all-play 61-47 &middot; Wk 13 full strength 105.7</p>
+        <p>The record matches the scoring. No complaints and no excuses.</p>
+      </div>
+    </li>
+    <li class="rank" style="--tc:#E4572E">
+      <div class="cell"><span>6</span></div>
+      <div class="rbody">
+        <div class="rhead"><span class="who"><span class="av md" style="--tc:#E4572E" aria-hidden="true"><span>TT</span><img src="https://sleepercdn.com/uploads/bde0074d24f62de19b7deeb64fb6eff7.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Trust the process</b><small>Brooksy3</small></span></span><span class="mv up">Up 2</span></div>
+        <p class="stats"><b>5-7</b> &middot; 1348.88 PF &middot; all-play 51-57 &middot; Wk 13 full strength 118.0</p>
+        <p>Scoring well enough to have a better record. The schedule has not been kind.</p>
+      </div>
+    </li>
+    <li class="rank" style="--tc:#EDAE49">
+      <div class="cell"><span>7</span></div>
+      <div class="rbody">
+        <div class="rhead"><span class="who"><span class="av md" style="--tc:#EDAE49" aria-hidden="true"><span>MF</span><img src="https://sleepercdn.com/uploads/6008ceffe1e8ff1f112ddce0875165a8.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Mr. Facilitator(Poop Era)</b><small>SteveFromMinecraft</small></span></span><span class="mv same">No change</span></div>
+        <p class="stats"><b>5-7</b> &middot; 1375.26 PF &middot; all-play 48-60 &middot; Wk 13 full strength 105.1</p>
+        <p>The record matches the scoring. No complaints and no excuses.</p>
+      </div>
+    </li>
+    <li class="rank" style="--tc:#30638E">
+      <div class="cell"><span>8</span></div>
+      <div class="rbody">
+        <div class="rhead"><span class="who"><span class="av md" style="--tc:#30638E" aria-hidden="true"><span>YO</span><img src="https://sleepercdn.com/uploads/2f997208aeb49b938d4530ee89e9f10e.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Yugi (Offline until 2029)</b><small>brenangell</small></span></span><span class="mv down">Down 2</span></div>
+        <p class="stats"><b>5-7</b> &middot; 1224.5 PF &middot; all-play 37-71 &middot; Wk 13 full strength 107.3</p>
+        <p>The record is running ahead of the scoring. An all-play mark of 37-71 says some of those wins were gifts.</p>
+      </div>
+    </li>
+    <li class="rank" style="--tc:#8E5572">
+      <div class="cell"><span>9</span></div>
+      <div class="rbody">
+        <div class="rhead"><span class="who"><span class="av md" style="--tc:#8E5572" aria-hidden="true"><span>IS</span><img src="https://sleepercdn.com/uploads/d050e20ae74718ad10f031751bd363a9.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Im so over this</b><small>DrewLan13</small></span></span><span class="mv same">No change</span></div>
+        <p class="stats"><b>3-9</b> &middot; 1224.34 PF &middot; all-play 37-71 &middot; Wk 13 full strength 92.4</p>
+        <p>Scoring well enough to have a better record. The schedule has not been kind.</p>
+      </div>
+    </li>
+    <li class="rank" style="--tc:#D1495B">
+      <div class="cell"><span>10</span></div>
+      <div class="rbody">
+        <div class="rhead"><span class="who"><span class="av md" style="--tc:#D1495B" aria-hidden="true"><span>EB</span><img src="https://sleepercdn.com/uploads/3269c0ec883bcaf2c629dca93a82e776.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>EZ-Bee-Z</b><small>MrEZx</small></span></span><span class="mv same">No change</span></div>
+        <p class="stats"><b>2-10</b> &middot; 1109.66 PF &middot; all-play 25-83 &middot; Wk 13 full strength 106.2</p>
+        <p>Scoring well enough to have a better record. The schedule has not been kind.</p>
+      </div>
+    </li></ol>
+  </section>
+
+  <section id="recap">
+    <h2>Week 12 recap</h2>
+    <div class="toggle" role="group" aria-label="Score view">
+      <button type="button" data-mode="actual" aria-pressed="true">Actual</button>
+      <button type="button" data-mode="best" aria-pressed="false">Best lineups</button>
+    </div>
+    <div id="games">
+    <article class="game">
+      
+        <div class="side" data-actual="122.1" data-best="142.4" style="--tc:#EDAE49">
+          <span class="who"><span class="av md" style="--tc:#EDAE49" aria-hidden="true"><span>MF</span><img src="https://sleepercdn.com/uploads/6008ceffe1e8ff1f112ddce0875165a8.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Mr. Facilitator(Poop Era)</b><small>SteveFromMinecraft</small></span></span>
+          <span class="sc"><span class="wtag">W</span><span class="num">122.1</span></span>
+          <span class="bar"><i style="width:59.8%" data-a="59.8" data-b="69.8"></i></span>
+        </div>
+        <div class="side" data-actual="93.74" data-best="131.84" style="--tc:#D1495B">
+          <span class="who"><span class="av md" style="--tc:#D1495B" aria-hidden="true"><span>EB</span><img src="https://sleepercdn.com/uploads/3269c0ec883bcaf2c629dca93a82e776.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>EZ-Bee-Z</b><small>MrEZx</small></span></span>
+          <span class="sc"><span class="wtag">W</span><span class="num">93.74</span></span>
+          <span class="bar"><i style="width:45.9%" data-a="45.9" data-b="64.6"></i></span>
+        </div>
+      <p class="tops">Top scorers: Caleb Williams 29.3 / Bryce Young 24.16</p>
+      <p class="bestnote">Left on the bench: Mr. Facilitator(Poop Era) 20.3, EZ-Bee-Z 38.1.</p>
+      <p>Mr. Facilitator(Poop Era) by 28.36. EZ-Bee-Z's best lineup (131.84) would have won it.</p>
+    </article>
+    <article class="game">
+      
+        <div class="side" data-actual="122.0" data-best="152.0" style="--tc:#00798C">
+          <span class="who"><span class="av md" style="--tc:#00798C" aria-hidden="true"><span>HW</span><img src="https://sleepercdn.com/uploads/c0091d5b8d6d472d5ea495b0c50d2f41.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Health &amp; Wellness</b><small>Lilsteazy21</small></span></span>
+          <span class="sc"><span class="wtag">W</span><span class="num">122</span></span>
+          <span class="bar"><i style="width:59.8%" data-a="59.8" data-b="74.5"></i></span>
+        </div>
+        <div class="side" data-actual="80.64" data-best="122.94" style="--tc:#3D5A80">
+          <span class="who"><span class="av md" style="--tc:#3D5A80" aria-hidden="true"><span>KL</span><img src="https://sleepercdn.com/uploads/e6464c70284f5eb41ca9d2af33f6fd13.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>KINGS LANDING 🏆</b><small>ATowns</small></span></span>
+          <span class="sc"><span class="wtag">W</span><span class="num">80.64</span></span>
+          <span class="bar"><i style="width:39.5%" data-a="39.5" data-b="60.3"></i></span>
+        </div>
+      <p class="tops">Top scorers: Bucky Irving 28.7 / James Cook III 19</p>
+      <p class="bestnote">Left on the bench: Health &amp; Wellness 30, KINGS LANDING 🏆 42.3.</p>
+      <p>Health &amp; Wellness by 41.36. KINGS LANDING 🏆's best lineup (122.94) would have won it.</p>
+    </article>
+    <article class="game">
+      
+        <div class="side" data-actual="120.82" data-best="159.42" style="--tc:#2E933C">
+          <span class="who"><span class="av md" style="--tc:#2E933C" aria-hidden="true"><span>TM</span><img src="https://sleepercdn.com/uploads/6bf38c0231a1bac8e3cdf7794b815490.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>The Meatsticks</b><small>Bigmeatstick</small></span></span>
+          <span class="sc"><span class="wtag">W</span><span class="num">120.82</span></span>
+          <span class="bar"><i style="width:59.2%" data-a="59.2" data-b="78.1"></i></span>
+        </div>
+        <div class="side" data-actual="90.64" data-best="97.94" style="--tc:#30638E">
+          <span class="who"><span class="av md" style="--tc:#30638E" aria-hidden="true"><span>YO</span><img src="https://sleepercdn.com/uploads/2f997208aeb49b938d4530ee89e9f10e.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Yugi (Offline until 2029)</b><small>brenangell</small></span></span>
+          <span class="sc"><span class="wtag">W</span><span class="num">90.64</span></span>
+          <span class="bar"><i style="width:44.4%" data-a="44.4" data-b="48.0"></i></span>
+        </div>
+      <p class="tops">Top scorers: Jonathan Taylor 31.4 / C.J. Stroud 28.54</p>
+      <p class="bestnote">Left on the bench: The Meatsticks 38.6, Yugi (Offline until 2029) 7.3.</p>
+      <p>The Meatsticks by 30.18.</p>
+    </article>
+    <article class="game">
+      
+        <div class="side" data-actual="157.82" data-best="168.22" style="--tc:#E4572E">
+          <span class="who"><span class="av md" style="--tc:#E4572E" aria-hidden="true"><span>TT</span><img src="https://sleepercdn.com/uploads/bde0074d24f62de19b7deeb64fb6eff7.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Trust the process</b><small>Brooksy3</small></span></span>
+          <span class="sc"><span class="wtag">W</span><span class="num">157.82</span></span>
+          <span class="bar"><i style="width:77.4%" data-a="77.4" data-b="82.5"></i></span>
+        </div>
+        <div class="side" data-actual="84.7" data-best="111.1" style="--tc:#6A4C93">
+          <span class="who"><span class="av md" style="--tc:#6A4C93" aria-hidden="true"><span>BB</span><img src="https://sleepercdn.com/uploads/38fff59c5a1500586a8a938259a7abd4.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Butter Boys</b><small>CaptButter</small></span></span>
+          <span class="sc"><span class="wtag">W</span><span class="num">84.7</span></span>
+          <span class="bar"><i style="width:41.5%" data-a="41.5" data-b="54.5"></i></span>
+        </div>
+      <p class="tops">Top scorers: DeVonta Smith 37.5 / Joe Burrow 21.14</p>
+      <p class="bestnote">Left on the bench: Trust the process 10.4, Butter Boys 26.4.</p>
+      <p>Trust the process by 73.12.</p>
+    </article>
+    <article class="game">
+      
+        <div class="side" data-actual="150.62" data-best="204.02" style="--tc:#9C6644">
+          <span class="who"><span class="av md" style="--tc:#9C6644" aria-hidden="true"><span>TF</span><img src="https://sleepercdn.com/avatars/thumbs/22b89c1f067ebca743f3802fe0daa1f8" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>The Fellowship</b><small>Yaak</small></span></span>
+          <span class="sc"><span class="wtag">W</span><span class="num">150.62</span></span>
+          <span class="bar"><i style="width:73.8%" data-a="73.8" data-b="100.0"></i></span>
+        </div>
+        <div class="side" data-actual="124.74" data-best="147.14" style="--tc:#8E5572">
+          <span class="who"><span class="av md" style="--tc:#8E5572" aria-hidden="true"><span>IS</span><img src="https://sleepercdn.com/uploads/d050e20ae74718ad10f031751bd363a9.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Im so over this</b><small>DrewLan13</small></span></span>
+          <span class="sc"><span class="wtag">W</span><span class="num">124.74</span></span>
+          <span class="bar"><i style="width:61.1%" data-a="61.1" data-b="72.1"></i></span>
+        </div>
+      <p class="tops">Top scorers: Jahmyr Gibbs 45.7 / Chuba Hubbard 42</p>
+      <p class="bestnote">Left on the bench: The Fellowship 53.4, Im so over this 22.4.</p>
+      <p>The Fellowship by 25.88.</p>
+    </article></div>
+    <dl class="awards"><div class="award"><dt>Nuclear performance</dt><dd>Jahmyr Gibbs, 45.7</dd><small>The Fellowship</small></div><div class="award"><dt>Top score</dt><dd>Trust the process, 157.82</dd></div><div class="award"><dt>The funeral</dt><dd>KINGS LANDING 🏆, 80.64</dd><small>Lowest score of the week</small></div><div class="award"><dt>Blowout</dt><dd>Trust the process by 73.12</dd><small>over Butter Boys</small></div><div class="award"><dt>Bench blunder</dt><dd>The Fellowship, 53.4 left</dd><small>Most points left on the bench</small></div><div class="award"><dt>Sharp shooter</dt><dd>Trust the process, 94%</dd><small>Share of best possible lineup</small></div><div class="award"><dt>Luckiest win</dt><dd>The Meatsticks, 120.82</dd><small>Only the 6th best score</small></div><div class="award"><dt>Heartbreaker</dt><dd>Im so over this, 124.74</dd><small>Best score to take a loss</small></div></dl>
+  </section>
+
+  <section id="bench">
+    <h2>Hall of bench pain</h2>
+    <p class="sub">Each team's worst single call: a bench player who outscored someone they could have replaced.</p>
+    <ul class="pain"><li class="">
+      <div class="ph"><span class="who"><span class="av md" style="--tc:#9C6644" aria-hidden="true"><span>TF</span><img src="https://sleepercdn.com/avatars/thumbs/22b89c1f067ebca743f3802fe0daa1f8" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>The Fellowship</b><small>Yaak</small></span></span><span class="lost"><b>27.5</b><small>pts lost</small></span></div>
+      <p>Benched Blake Corum (27.5) and started Tee Higgins (0).
+      <span class="verdict">Won anyway.</span></p></li><li class="">
+      <div class="ph"><span class="who"><span class="av md" style="--tc:#D1495B" aria-hidden="true"><span>EB</span><img src="https://sleepercdn.com/uploads/3269c0ec883bcaf2c629dca93a82e776.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>EZ-Bee-Z</b><small>MrEZx</small></span></span><span class="lost"><b>20.9</b><small>pts lost</small></span></div>
+      <p>Benched Malachi Fields (22) and started Pat Freiermuth (1.1).
+      <span class="verdict">Lost anyway.</span></p></li><li class="">
+      <div class="ph"><span class="who"><span class="av md" style="--tc:#3D5A80" aria-hidden="true"><span>KL</span><img src="https://sleepercdn.com/uploads/e6464c70284f5eb41ca9d2af33f6fd13.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>KINGS LANDING 🏆</b><small>ATowns</small></span></span><span class="lost"><b>15.5</b><small>pts lost</small></span></div>
+      <p>Benched Sam Darnold (19.04) and started Josh Allen (3.54).
+      <span class="verdict">Lost anyway.</span></p></li><li class="">
+      <div class="ph"><span class="who"><span class="av md" style="--tc:#2E933C" aria-hidden="true"><span>TM</span><img src="https://sleepercdn.com/uploads/6bf38c0231a1bac8e3cdf7794b815490.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>The Meatsticks</b><small>Bigmeatstick</small></span></span><span class="lost"><b>14.4</b><small>pts lost</small></span></div>
+      <p>Benched Emeka Egbuka (16.9) and started DJ Moore (2.5).
+      <span class="verdict">Won anyway.</span></p></li><li class="">
+      <div class="ph"><span class="who"><span class="av md" style="--tc:#8E5572" aria-hidden="true"><span>IS</span><img src="https://sleepercdn.com/uploads/d050e20ae74718ad10f031751bd363a9.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Im so over this</b><small>DrewLan13</small></span></span><span class="lost"><b>12.84</b><small>pts lost</small></span></div>
+      <p>Benched Jacoby Brissett (16.44) and started Matthew Stafford (3.6).
+      <span class="verdict">Lost anyway.</span></p></li><li class="">
+      <div class="ph"><span class="who"><span class="av md" style="--tc:#00798C" aria-hidden="true"><span>HW</span><img src="https://sleepercdn.com/uploads/c0091d5b8d6d472d5ea495b0c50d2f41.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Health &amp; Wellness</b><small>Lilsteazy21</small></span></span><span class="lost"><b>12.3</b><small>pts lost</small></span></div>
+      <p>Benched Deshaun Watson (19.4) and started Jayden Daniels (7.1).
+      <span class="verdict">Won anyway.</span></p></li><li class="">
+      <div class="ph"><span class="who"><span class="av md" style="--tc:#EDAE49" aria-hidden="true"><span>MF</span><img src="https://sleepercdn.com/uploads/6008ceffe1e8ff1f112ddce0875165a8.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Mr. Facilitator(Poop Era)</b><small>SteveFromMinecraft</small></span></span><span class="lost"><b>9.5</b><small>pts lost</small></span></div>
+      <p>Benched Kyle Monangai (15.4) and started David Montgomery (5.9).
+      <span class="verdict">Won anyway.</span></p></li><li class="">
+      <div class="ph"><span class="who"><span class="av md" style="--tc:#6A4C93" aria-hidden="true"><span>BB</span><img src="https://sleepercdn.com/uploads/38fff59c5a1500586a8a938259a7abd4.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Butter Boys</b><small>CaptButter</small></span></span><span class="lost"><b>9.3</b><small>pts lost</small></span></div>
+      <p>Benched Dalton Schultz (11.6) and started Malik Washington (2.3).
+      <span class="verdict">Lost anyway.</span></p></li><li class="">
+      <div class="ph"><span class="who"><span class="av md" style="--tc:#E4572E" aria-hidden="true"><span>TT</span><img src="https://sleepercdn.com/uploads/bde0074d24f62de19b7deeb64fb6eff7.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Trust the process</b><small>Brooksy3</small></span></span><span class="lost"><b>8.1</b><small>pts lost</small></span></div>
+      <p>Benched Devaughn Vele (10.2) and started Mike Gesicki (2.1).
+      <span class="verdict">Won anyway.</span></p></li><li class="">
+      <div class="ph"><span class="who"><span class="av md" style="--tc:#30638E" aria-hidden="true"><span>YO</span><img src="https://sleepercdn.com/uploads/2f997208aeb49b938d4530ee89e9f10e.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Yugi (Offline until 2029)</b><small>brenangell</small></span></span><span class="lost"><b>5.7</b><small>pts lost</small></span></div>
+      <p>Benched Samaje Perine (6.4) and started Saquon Barkley (0.7).
+      <span class="verdict">Lost anyway.</span></p></li></ul>
+  </section>
+
+  <section id="luck">
+    <h2>Luck meter</h2>
+    <p class="sub">Actual wins compared to expected wins, which is what your weekly scores would earn if you played every team every week.</p>
+    <ul class="luck"><li><span class="who"><span class="av md" style="--tc:#00798C" aria-hidden="true"><span>HW</span><img src="https://sleepercdn.com/uploads/c0091d5b8d6d472d5ea495b0c50d2f41.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Health &amp; Wellness</b><small>Lilsteazy21</small></span></span><span class="meter"><i class="pos" style="left:50%;width:50.0%"></i></span>
+      <span class="lk"><b>Lucky</b><small>9-3 actual, 5.4 expected</small></span></li><li><span class="who"><span class="av md" style="--tc:#30638E" aria-hidden="true"><span>YO</span><img src="https://sleepercdn.com/uploads/2f997208aeb49b938d4530ee89e9f10e.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Yugi (Offline until 2029)</b><small>brenangell</small></span></span><span class="meter"><i class="pos" style="left:50%;width:12.5%"></i></span>
+      <span class="lk"><b>Lucky</b><small>5-7 actual, 4.1 expected</small></span></li><li><span class="who"><span class="av md" style="--tc:#6A4C93" aria-hidden="true"><span>BB</span><img src="https://sleepercdn.com/uploads/38fff59c5a1500586a8a938259a7abd4.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Butter Boys</b><small>CaptButter</small></span></span><span class="meter"><i class="pos" style="left:50%;width:3.1%"></i></span>
+      <span class="lk"><b>Earned it</b><small>7-5 actual, 6.8 expected</small></span></li><li><span class="who"><span class="av md" style="--tc:#EDAE49" aria-hidden="true"><span>MF</span><img src="https://sleepercdn.com/uploads/6008ceffe1e8ff1f112ddce0875165a8.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Mr. Facilitator(Poop Era)</b><small>SteveFromMinecraft</small></span></span><span class="meter"><i class="neg" style="left:45.3%;width:4.7%"></i></span>
+      <span class="lk"><b>Earned it</b><small>5-7 actual, 5.3 expected</small></span></li><li><span class="who"><span class="av md" style="--tc:#2E933C" aria-hidden="true"><span>TM</span><img src="https://sleepercdn.com/uploads/6bf38c0231a1bac8e3cdf7794b815490.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>The Meatsticks</b><small>Bigmeatstick</small></span></span><span class="meter"><i class="neg" style="left:45.3%;width:4.7%"></i></span>
+      <span class="lk"><b>Earned it</b><small>7-5 actual, 7.3 expected</small></span></li><li><span class="who"><span class="av md" style="--tc:#9C6644" aria-hidden="true"><span>TF</span><img src="https://sleepercdn.com/avatars/thumbs/22b89c1f067ebca743f3802fe0daa1f8" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>The Fellowship</b><small>Yaak</small></span></span><span class="meter"><i class="neg" style="left:42.2%;width:7.8%"></i></span>
+      <span class="lk"><b>Unlucky</b><small>10-2 actual, 10.6 expected</small></span></li><li><span class="who"><span class="av md" style="--tc:#E4572E" aria-hidden="true"><span>TT</span><img src="https://sleepercdn.com/uploads/bde0074d24f62de19b7deeb64fb6eff7.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Trust the process</b><small>Brooksy3</small></span></span><span class="meter"><i class="neg" style="left:40.6%;width:9.4%"></i></span>
+      <span class="lk"><b>Unlucky</b><small>5-7 actual, 5.7 expected</small></span></li><li><span class="who"><span class="av md" style="--tc:#D1495B" aria-hidden="true"><span>EB</span><img src="https://sleepercdn.com/uploads/3269c0ec883bcaf2c629dca93a82e776.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>EZ-Bee-Z</b><small>MrEZx</small></span></span><span class="meter"><i class="neg" style="left:39.1%;width:10.9%"></i></span>
+      <span class="lk"><b>Unlucky</b><small>2-10 actual, 2.8 expected</small></span></li><li><span class="who"><span class="av md" style="--tc:#3D5A80" aria-hidden="true"><span>KL</span><img src="https://sleepercdn.com/uploads/e6464c70284f5eb41ca9d2af33f6fd13.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>KINGS LANDING 🏆</b><small>ATowns</small></span></span><span class="meter"><i class="neg" style="left:37.5%;width:12.5%"></i></span>
+      <span class="lk"><b>Unlucky</b><small>7-5 actual, 7.9 expected</small></span></li><li><span class="who"><span class="av md" style="--tc:#8E5572" aria-hidden="true"><span>IS</span><img src="https://sleepercdn.com/uploads/d050e20ae74718ad10f031751bd363a9.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Im so over this</b><small>DrewLan13</small></span></span><span class="meter"><i class="neg" style="left:34.4%;width:15.6%"></i></span>
+      <span class="lk"><b>Unlucky</b><small>3-9 actual, 4.1 expected</small></span></li></ul>
+  </section>
+
+  <section id="preview">
+    <h2>Week 13 preview</h2>
+    <p class="sub">Moneylines use Sleeper's projections for each starting lineup, scored with league settings, then a normal curve with a 34-point spread on the margin, no vig. They move as lineups change.</p>
+    
+    <article class="pick">
+      <p class="tag">Game of the week</p>
+      <div class="odds"><div class="oline"><span class="who"><span class="av md" style="--tc:#D1495B" aria-hidden="true"><span>EB</span><img src="https://sleepercdn.com/uploads/3269c0ec883bcaf2c629dca93a82e776.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>EZ-Bee-Z</b><small>MrEZx &middot; 2-10</small></span></span>
+          <span class="ml">+186</span><span class="pj">104.3 proj</span></div><div class="oline"><span class="who"><span class="av md" style="--tc:#2E933C" aria-hidden="true"><span>TM</span><img src="https://sleepercdn.com/uploads/6bf38c0231a1bac8e3cdf7794b815490.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>The Meatsticks</b><small>Bigmeatstick &middot; 7-5</small></span></span>
+          <span class="ml">-186</span><span class="pj">117.4 proj</span></div></div>
+      
+    </article>
+    <article class="pick">
+      
+      <div class="odds"><div class="oline"><span class="who"><span class="av md" style="--tc:#E4572E" aria-hidden="true"><span>TT</span><img src="https://sleepercdn.com/uploads/bde0074d24f62de19b7deeb64fb6eff7.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Trust the process</b><small>Brooksy3 &middot; 5-7</small></span></span>
+          <span class="ml">-359</span><span class="pj">111.0 proj</span></div><div class="oline"><span class="who"><span class="av md" style="--tc:#8E5572" aria-hidden="true"><span>IS</span><img src="https://sleepercdn.com/uploads/d050e20ae74718ad10f031751bd363a9.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Im so over this</b><small>DrewLan13 &middot; 3-9</small></span></span>
+          <span class="ml">+359</span><span class="pj">84.5 proj</span></div></div>
+      <p class="q">Injury watch: DeVonta Smith (Questionable), Parker Washington (Questionable)</p><p class="q"><b>Lineup check:</b> Trust the process has 7.0 more projected points available on the bench; Im so over this has 7.9 more projected points available on the bench.</p>
+    </article>
+    <article class="pick">
+      
+      <div class="odds"><div class="oline"><span class="who"><span class="av md" style="--tc:#30638E" aria-hidden="true"><span>YO</span><img src="https://sleepercdn.com/uploads/2f997208aeb49b938d4530ee89e9f10e.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Yugi (Offline until 2029)</b><small>brenangell &middot; 5-7</small></span></span>
+          <span class="ml">+804</span><span class="pj">102.7 proj</span></div><div class="oline"><span class="who"><span class="av md" style="--tc:#9C6644" aria-hidden="true"><span>TF</span><img src="https://sleepercdn.com/avatars/thumbs/22b89c1f067ebca743f3802fe0daa1f8" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>The Fellowship</b><small>Yaak &middot; 10-2</small></span></span>
+          <span class="ml">-804</span><span class="pj">144.3 proj</span></div></div>
+      <p class="q">Injury watch: Saquon Barkley (Questionable), Tee Higgins (Questionable)</p><p class="q"><b>Lineup check:</b> Yugi (Offline until 2029) has 4.6 more projected points available on the bench.</p>
+    </article>
+    <article class="pick">
+      
+      <div class="odds"><div class="oline"><span class="who"><span class="av md" style="--tc:#00798C" aria-hidden="true"><span>HW</span><img src="https://sleepercdn.com/uploads/c0091d5b8d6d472d5ea495b0c50d2f41.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Health &amp; Wellness</b><small>Lilsteazy21 &middot; 9-3</small></span></span>
+          <span class="ml">-1524</span><span class="pj">118.7 proj</span></div><div class="oline"><span class="who"><span class="av md" style="--tc:#6A4C93" aria-hidden="true"><span>BB</span><img src="https://sleepercdn.com/uploads/38fff59c5a1500586a8a938259a7abd4.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Butter Boys</b><small>CaptButter &middot; 7-5</small></span></span>
+          <span class="ml">+1524</span><span class="pj">66.3 proj</span></div></div>
+      <p class="q">Injury watch: Joe Burrow (Questionable), Antonio Williams (Doubtful), Malik Washington (IR)</p><p class="q"><b>Lineup check:</b> Butter Boys has 39.4 more projected points available on the bench.</p>
+    </article>
+    <article class="pick">
+      <p class="tag">Lock of the week</p>
+      <div class="odds"><div class="oline"><span class="who"><span class="av md" style="--tc:#EDAE49" aria-hidden="true"><span>MF</span><img src="https://sleepercdn.com/uploads/6008ceffe1e8ff1f112ddce0875165a8.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>Mr. Facilitator(Poop Era)</b><small>SteveFromMinecraft &middot; 5-7</small></span></span>
+          <span class="ml">+1916</span><span class="pj">81.7 proj</span></div><div class="oline"><span class="who"><span class="av md" style="--tc:#3D5A80" aria-hidden="true"><span>KL</span><img src="https://sleepercdn.com/uploads/e6464c70284f5eb41ca9d2af33f6fd13.jpg" alt="" loading="lazy" onerror="this.remove()"></span><span class="nm"><b>KINGS LANDING 🏆</b><small>ATowns &middot; 7-5</small></span></span>
+          <span class="ml">-1916</span><span class="pj">137.7 proj</span></div></div>
+      <p class="q">Injury watch: Caleb Williams (Questionable), Kyren Williams (Questionable), Christian Watson (Questionable), Brenton Strange (Questionable)</p><p class="q"><b>Lineup check:</b> Mr. Facilitator(Poop Era) has 23.4 more projected points available on the bench.</p>
+    </article>
+  </section>
+</main>
+<footer>Data from the Sleeper API. Updated Wed Dec 2, 4:32 AM ET.</footer>
+<script>
+(function(){
+  var games=document.getElementById('games');
+  function apply(mode){
+    games.classList.toggle('best',mode==='best');
+    document.querySelectorAll('.toggle button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.mode===mode)});
+    games.querySelectorAll('.game').forEach(function(g){
+      var sides=[].slice.call(g.querySelectorAll('.side')),vals=sides.map(function(s){return parseFloat(s.dataset[mode])});
+      var top=vals[0]>=vals[1]?0:1;
+      sides.forEach(function(s,i){
+        s.querySelector('.num').textContent=(+vals[i].toFixed(2)).toString();
+        s.classList.toggle('win',i===top);
+        var bar=s.querySelector('.bar i');bar.style.width=bar.dataset[mode==='best'?'b':'a']+'%';
+      });
+    });
+  }
+  document.querySelectorAll('.toggle button').forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.mode)})});
+  apply('actual');
+})();
+</script>
+</body>
+</html>

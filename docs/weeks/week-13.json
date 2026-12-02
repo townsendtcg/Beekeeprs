@@ -1,0 +1,240 @@
+{
+  "preview_week": 13,
+  "completed_week": 12,
+  "rankings": {
+    "EZ-Bee-Z": {
+      "w": 2,
+      "l": 10,
+      "t": 0,
+      "pf": 1109.66,
+      "pa": 1520.32,
+      "apw": 25,
+      "apl": 83,
+      "score": 0.3085,
+      "xw": 2.7778,
+      "strength": 106.18,
+      "luck": -0.7778,
+      "rank": 10
+    },
+    "Health & Wellness": {
+      "w": 9,
+      "l": 3,
+      "t": 0,
+      "pf": 1363.16,
+      "pa": 1208.06,
+      "apw": 49,
+      "apl": 59,
+      "score": 0.5315,
+      "xw": 5.4444,
+      "strength": 118.95,
+      "luck": 3.5556,
+      "rank": 4
+    },
+    "Mr. Facilitator(Poop Era)": {
+      "w": 5,
+      "l": 7,
+      "t": 0,
+      "pf": 1375.26,
+      "pa": 1328.94,
+      "apw": 48,
+      "apl": 60,
+      "score": 0.4319,
+      "xw": 5.3333,
+      "strength": 105.1,
+      "luck": -0.3333,
+      "rank": 7
+    },
+    "Yugi (Offline until 2029)": {
+      "w": 5,
+      "l": 7,
+      "t": 0,
+      "pf": 1224.5,
+      "pa": 1407.8,
+      "apw": 37,
+      "apl": 71,
+      "score": 0.4019,
+      "xw": 4.1111,
+      "strength": 107.32,
+      "luck": 0.8889,
+      "rank": 8
+    },
+    "Butter Boys": {
+      "w": 7,
+      "l": 5,
+      "t": 0,
+      "pf": 1478.78,
+      "pa": 1430.42,
+      "apw": 61,
+      "apl": 47,
+      "score": 0.5165,
+      "xw": 6.7778,
+      "strength": 105.7,
+      "luck": 0.2222,
+      "rank": 5
+    },
+    "The Meatsticks": {
+      "w": 7,
+      "l": 5,
+      "t": 0,
+      "pf": 1457.14,
+      "pa": 1287.5,
+      "apw": 66,
+      "apl": 42,
+      "score": 0.5539,
+      "xw": 7.3333,
+      "strength": 118.17,
+      "luck": -0.3333,
+      "rank": 3
+    },
+    "Trust the process": {
+      "w": 5,
+      "l": 7,
+      "t": 0,
+      "pf": 1348.88,
+      "pa": 1324.54,
+      "apw": 51,
+      "apl": 57,
+      "score": 0.4733,
+      "xw": 5.6667,
+      "strength": 118.02,
+      "luck": -0.6667,
+      "rank": 6
+    },
+    "Im so over this": {
+      "w": 3,
+      "l": 9,
+      "t": 0,
+      "pf": 1224.34,
+      "pa": 1406.36,
+      "apw": 37,
+      "apl": 71,
+      "score": 0.3334,
+      "xw": 4.1111,
+      "strength": 92.39,
+      "luck": -1.1111,
+      "rank": 9
+    },
+    "KINGS LANDING 🏆": {
+      "w": 7,
+      "l": 5,
+      "t": 0,
+      "pf": 1506.44,
+      "pa": 1471.5,
+      "apw": 71,
+      "apl": 37,
+      "score": 0.6334,
+      "xw": 7.8889,
+      "strength": 138.56,
+      "luck": -0.8889,
+      "rank": 2
+    },
+    "The Fellowship": {
+      "w": 10,
+      "l": 2,
+      "t": 0,
+      "pf": 1785.84,
+      "pa": 1488.56,
+      "apw": 95,
+      "apl": 13,
+      "score": 0.8092,
+      "xw": 10.5556,
+      "strength": 145.7,
+      "luck": -0.5556,
+      "rank": 1
+    }
+  },
+  "optimal": {
+    "Mr. Facilitator(Poop Era)": {
+      "actual": 122.1,
+      "best": 142.4
+    },
+    "EZ-Bee-Z": {
+      "actual": 93.74,
+      "best": 131.84
+    },
+    "Health & Wellness": {
+      "actual": 122.0,
+      "best": 152.0
+    },
+    "KINGS LANDING 🏆": {
+      "actual": 80.64,
+      "best": 122.94
+    },
+    "The Meatsticks": {
+      "actual": 120.82,
+      "best": 159.42
+    },
+    "Yugi (Offline until 2029)": {
+      "actual": 90.64,
+      "best": 97.94
+    },
+    "Trust the process": {
+      "actual": 157.82,
+      "best": 168.22
+    },
+    "Butter Boys": {
+      "actual": 84.7,
+      "best": 111.1
+    },
+    "The Fellowship": {
+      "actual": 150.62,
+      "best": 204.02
+    },
+    "Im so over this": {
+      "actual": 124.74,
+      "best": 147.14
+    }
+  },
+  "preview": [
+    {
+      "Mr. Facilitator(Poop Era)": {
+        "proj": 81.7,
+        "ml": "+1916"
+      },
+      "KINGS LANDING 🏆": {
+        "proj": 137.7,
+        "ml": "-1916"
+      }
+    },
+    {
+      "EZ-Bee-Z": {
+        "proj": 104.3,
+        "ml": "+186"
+      },
+      "The Meatsticks": {
+        "proj": 117.4,
+        "ml": "-186"
+      }
+    },
+    {
+      "Health & Wellness": {
+        "proj": 118.7,
+        "ml": "-1524"
+      },
+      "Butter Boys": {
+        "proj": 66.3,
+        "ml": "+1524"
+      }
+    },
+    {
+      "Yugi (Offline until 2029)": {
+        "proj": 102.7,
+        "ml": "+804"
+      },
+      "The Fellowship": {
+        "proj": 144.3,
+        "ml": "-804"
+      }
+    },
+    {
+      "Trust the process": {
+        "proj": 111.0,
+        "ml": "-359"
+      },
+      "Im so over this": {
+        "proj": 84.5,
+        "ml": "+359"
+      }
+    }
+  ]
+}
