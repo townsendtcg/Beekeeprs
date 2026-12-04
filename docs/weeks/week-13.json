@@ -10,9 +10,9 @@
       "pa": 1520.32,
       "apw": 25,
       "apl": 83,
-      "score": 0.3085,
+      "score": 0.2994,
       "xw": 2.7778,
-      "strength": 106.18,
+      "strength": 103.63,
       "luck": -0.7778,
       "rank": 10
     },
@@ -24,11 +24,11 @@
       "pa": 1208.06,
       "apw": 49,
       "apl": 59,
-      "score": 0.5315,
+      "score": 0.5291,
       "xw": 5.4444,
-      "strength": 118.95,
+      "strength": 118.3,
       "luck": 3.5556,
-      "rank": 4
+      "rank": 5
     },
     "Mr. Facilitator(Poop Era)": {
       "w": 5,
@@ -38,9 +38,9 @@
       "pa": 1328.94,
       "apw": 48,
       "apl": 60,
-      "score": 0.4319,
+      "score": 0.4268,
       "xw": 5.3333,
-      "strength": 105.1,
+      "strength": 104.07,
       "luck": -0.3333,
       "rank": 7
     },
@@ -52,9 +52,9 @@
       "pa": 1407.8,
       "apw": 37,
       "apl": 71,
-      "score": 0.4019,
+      "score": 0.3989,
       "xw": 4.1111,
-      "strength": 107.32,
+      "strength": 106.97,
       "luck": 0.8889,
       "rank": 8
     },
@@ -66,11 +66,11 @@
       "pa": 1430.42,
       "apw": 61,
       "apl": 47,
-      "score": 0.5165,
+      "score": 0.5306,
       "xw": 6.7778,
-      "strength": 105.7,
+      "strength": 111.69,
       "luck": 0.2222,
-      "rank": 5
+      "rank": 4
     },
     "The Meatsticks": {
       "w": 7,
@@ -80,9 +80,9 @@
       "pa": 1287.5,
       "apw": 66,
       "apl": 42,
-      "score": 0.5539,
+      "score": 0.5558,
       "xw": 7.3333,
-      "strength": 118.17,
+      "strength": 119.14,
       "luck": -0.3333,
       "rank": 3
     },
@@ -94,9 +94,9 @@
       "pa": 1324.54,
       "apw": 51,
       "apl": 57,
-      "score": 0.4733,
+      "score": 0.4702,
       "xw": 5.6667,
-      "strength": 118.02,
+      "strength": 117.14,
       "luck": -0.6667,
       "rank": 6
     },
@@ -108,9 +108,9 @@
       "pa": 1406.36,
       "apw": 37,
       "apl": 71,
-      "score": 0.3334,
+      "score": 0.3385,
       "xw": 4.1111,
-      "strength": 92.39,
+      "strength": 95.72,
       "luck": -1.1111,
       "rank": 9
     },
@@ -122,9 +122,9 @@
       "pa": 1471.5,
       "apw": 71,
       "apl": 37,
-      "score": 0.6334,
+      "score": 0.6346,
       "xw": 7.8889,
-      "strength": 138.56,
+      "strength": 138.32,
       "luck": -0.8889,
       "rank": 2
     },
@@ -136,9 +136,9 @@
       "pa": 1488.56,
       "apw": 95,
       "apl": 13,
-      "score": 0.8092,
+      "score": 0.8095,
       "xw": 10.5556,
-      "strength": 145.7,
+      "strength": 144.8,
       "luck": -0.5556,
       "rank": 1
     }
@@ -182,58 +182,58 @@
     },
     "Im so over this": {
       "actual": 124.74,
-      "best": 147.14
+      "best": 167.44
     }
   },
   "preview": [
     {
       "Mr. Facilitator(Poop Era)": {
-        "proj": 81.7,
-        "ml": "+1916"
+        "proj": 92.6,
+        "ml": "+726"
       },
       "KINGS LANDING 🏆": {
-        "proj": 137.7,
-        "ml": "-1916"
+        "proj": 132.3,
+        "ml": "-726"
       }
     },
     {
       "EZ-Bee-Z": {
-        "proj": 104.3,
-        "ml": "+186"
+        "proj": 101.9,
+        "ml": "+219"
       },
       "The Meatsticks": {
-        "proj": 117.4,
-        "ml": "-186"
+        "proj": 118.4,
+        "ml": "-219"
       }
     },
     {
       "Health & Wellness": {
-        "proj": 118.7,
-        "ml": "-1524"
+        "proj": 118.1,
+        "ml": "-124"
       },
       "Butter Boys": {
-        "proj": 66.3,
-        "ml": "+1524"
+        "proj": 113.5,
+        "ml": "+124"
       }
     },
     {
       "Yugi (Offline until 2029)": {
-        "proj": 102.7,
-        "ml": "+804"
+        "proj": 100.1,
+        "ml": "+490"
       },
       "The Fellowship": {
-        "proj": 144.3,
-        "ml": "-804"
+        "proj": 132.6,
+        "ml": "-490"
       }
     },
     {
       "Trust the process": {
-        "proj": 111.0,
-        "ml": "-359"
+        "proj": 117.1,
+        "ml": "-389"
       },
       "Im so over this": {
-        "proj": 84.5,
-        "ml": "+359"
+        "proj": 89.1,
+        "ml": "+389"
       }
     }
   ]
