@@ -10,9 +10,9 @@
       "pa": 1636.68,
       "apw": 33,
       "apl": 84,
-      "score": 0.3272,
+      "score": 0.3285,
       "xw": 3.6667,
-      "strength": 102.25,
+      "strength": 102.32,
       "luck": -0.6667,
       "rank": 9
     },
@@ -24,9 +24,9 @@
       "pa": 1289.0,
       "apw": 52,
       "apl": 65,
-      "score": 0.4937,
+      "score": 0.4876,
       "xw": 5.7778,
-      "strength": 106.23,
+      "strength": 103.56,
       "luck": 4.2222,
       "rank": 5
     },
@@ -38,9 +38,9 @@
       "pa": 1458.02,
       "apw": 49,
       "apl": 68,
-      "score": 0.4297,
+      "score": 0.4253,
       "xw": 5.4444,
-      "strength": 111.42,
+      "strength": 109.34,
       "luck": -0.4444,
       "rank": 7
     },
@@ -52,9 +52,9 @@
       "pa": 1497.2,
       "apw": 42,
       "apl": 75,
-      "score": 0.4216,
+      "score": 0.4213,
       "xw": 4.6667,
-      "strength": 112.46,
+      "strength": 111.85,
       "luck": 1.3333,
       "rank": 8
     },
@@ -66,9 +66,9 @@
       "pa": 1527.52,
       "apw": 61,
       "apl": 56,
-      "score": 0.5384,
+      "score": 0.5395,
       "xw": 6.7778,
-      "strength": 125.51,
+      "strength": 125.39,
       "luck": 0.2222,
       "rank": 4
     },
@@ -80,9 +80,9 @@
       "pa": 1405.4,
       "apw": 73,
       "apl": 44,
-      "score": 0.5677,
+      "score": 0.5716,
       "xw": 8.1111,
-      "strength": 125.48,
+      "strength": 126.37,
       "luck": -1.1111,
       "rank": 3
     },
@@ -94,9 +94,9 @@
       "pa": 1427.1,
       "apw": 57,
       "apl": 60,
-      "score": 0.476,
+      "score": 0.4785,
       "xw": 6.3333,
-      "strength": 113.38,
+      "strength": 113.81,
       "luck": -0.3333,
       "rank": 6
     },
@@ -108,9 +108,9 @@
       "pa": 1519.28,
       "apw": 41,
       "apl": 76,
-      "score": 0.321,
+      "score": 0.3245,
       "xw": 4.5556,
-      "strength": 91.9,
+      "strength": 92.79,
       "luck": -1.5556,
       "rank": 10
     },
@@ -122,9 +122,9 @@
       "pa": 1555.46,
       "apw": 80,
       "apl": 37,
-      "score": 0.6532,
+      "score": 0.6524,
       "xw": 8.8889,
-      "strength": 140.81,
+      "strength": 139.92,
       "luck": -0.8889,
       "rank": 2
     },
@@ -136,9 +136,9 @@
       "pa": 1601.38,
       "apw": 97,
       "apl": 20,
-      "score": 0.7495,
+      "score": 0.7487,
       "xw": 10.7778,
-      "strength": 137.34,
+      "strength": 136.46,
       "luck": -0.7778,
       "rank": 1
     }
@@ -166,7 +166,7 @@
     },
     "Butter Boys": {
       "actual": 80.94,
-      "best": 108.02
+      "best": 111.22
     },
     "Yugi (Offline until 2029)": {
       "actual": 112.82,
@@ -188,52 +188,52 @@
   "preview": [
     {
       "Mr. Facilitator(Poop Era)": {
-        "proj": 90.9,
-        "ml": "+480"
+        "proj": 109.3,
+        "ml": "+193"
       },
       "The Meatsticks": {
-        "proj": 123.0,
-        "ml": "-480"
+        "proj": 123.2,
+        "ml": "-193"
       }
     },
     {
       "Butter Boys": {
-        "proj": 121.5,
-        "ml": "+250"
+        "proj": 122.9,
+        "ml": "+224"
       },
       "KINGS LANDING 🏆": {
-        "proj": 140.8,
-        "ml": "-250"
+        "proj": 139.9,
+        "ml": "-224"
       }
     },
     {
       "EZ-Bee-Z": {
-        "proj": 101.6,
-        "ml": "+520"
+        "proj": 101.7,
+        "ml": "+484"
       },
       "The Fellowship": {
-        "proj": 135.3,
-        "ml": "-520"
+        "proj": 134.0,
+        "ml": "-484"
       }
     },
     {
       "Health & Wellness": {
-        "proj": 106.2,
-        "ml": "-456"
+        "proj": 103.4,
+        "ml": "-176"
       },
       "Im so over this": {
-        "proj": 75.1,
-        "ml": "+456"
+        "proj": 91.4,
+        "ml": "+176"
       }
     },
     {
       "Yugi (Offline until 2029)": {
-        "proj": 112.3,
-        "ml": "-105"
+        "proj": 101.7,
+        "ml": "+151"
       },
       "Trust the process": {
-        "proj": 111.2,
-        "ml": "+105"
+        "proj": 110.4,
+        "ml": "-151"
       }
     }
   ]
