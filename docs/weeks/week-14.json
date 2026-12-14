@@ -10,9 +10,9 @@
       "pa": 1636.68,
       "apw": 33,
       "apl": 84,
-      "score": 0.3285,
+      "score": 0.3326,
       "xw": 3.6667,
-      "strength": 102.32,
+      "strength": 103.36,
       "luck": -0.6667,
       "rank": 9
     },
@@ -24,9 +24,9 @@
       "pa": 1289.0,
       "apw": 52,
       "apl": 65,
-      "score": 0.4876,
+      "score": 0.5015,
       "xw": 5.7778,
-      "strength": 103.56,
+      "strength": 108.54,
       "luck": 4.2222,
       "rank": 5
     },
@@ -38,9 +38,9 @@
       "pa": 1458.02,
       "apw": 49,
       "apl": 68,
-      "score": 0.4253,
+      "score": 0.4444,
       "xw": 5.4444,
-      "strength": 109.34,
+      "strength": 116.77,
       "luck": -0.4444,
       "rank": 7
     },
@@ -52,9 +52,9 @@
       "pa": 1497.2,
       "apw": 42,
       "apl": 75,
-      "score": 0.4213,
+      "score": 0.411,
       "xw": 4.6667,
-      "strength": 111.85,
+      "strength": 107.99,
       "luck": 1.3333,
       "rank": 8
     },
@@ -66,9 +66,9 @@
       "pa": 1527.52,
       "apw": 61,
       "apl": 56,
-      "score": 0.5395,
+      "score": 0.5505,
       "xw": 6.7778,
-      "strength": 125.39,
+      "strength": 130.86,
       "luck": 0.2222,
       "rank": 4
     },
@@ -80,9 +80,9 @@
       "pa": 1405.4,
       "apw": 73,
       "apl": 44,
-      "score": 0.5716,
+      "score": 0.5882,
       "xw": 8.1111,
-      "strength": 126.37,
+      "strength": 134.13,
       "luck": -1.1111,
       "rank": 3
     },
@@ -94,9 +94,9 @@
       "pa": 1427.1,
       "apw": 57,
       "apl": 60,
-      "score": 0.4785,
+      "score": 0.4684,
       "xw": 6.3333,
-      "strength": 113.81,
+      "strength": 110.15,
       "luck": -0.3333,
       "rank": 6
     },
@@ -108,9 +108,9 @@
       "pa": 1519.28,
       "apw": 41,
       "apl": 76,
-      "score": 0.3245,
+      "score": 0.3134,
       "xw": 4.5556,
-      "strength": 92.79,
+      "strength": 87.14,
       "luck": -1.5556,
       "rank": 10
     },
@@ -122,9 +122,9 @@
       "pa": 1555.46,
       "apw": 80,
       "apl": 37,
-      "score": 0.6524,
+      "score": 0.6521,
       "xw": 8.8889,
-      "strength": 139.92,
+      "strength": 142.07,
       "luck": -0.8889,
       "rank": 2
     },
@@ -136,9 +136,9 @@
       "pa": 1601.38,
       "apw": 97,
       "apl": 20,
-      "score": 0.7487,
+      "score": 0.7159,
       "xw": 10.7778,
-      "strength": 136.46,
+      "strength": 125.6,
       "luck": -0.7778,
       "rank": 1
     }
@@ -162,7 +162,7 @@
     },
     "Health & Wellness": {
       "actual": 97.1,
-      "best": 134.66
+      "best": 139.76
     },
     "Butter Boys": {
       "actual": 80.94,
@@ -174,7 +174,7 @@
     },
     "The Fellowship": {
       "actual": 89.4,
-      "best": 89.4
+      "best": 90.4
     },
     "Trust the process": {
       "actual": 112.92,
@@ -188,52 +188,52 @@
   "preview": [
     {
       "Mr. Facilitator(Poop Era)": {
-        "proj": 109.3,
-        "ml": "+193"
+        "proj": 131.4,
+        "ml": "+154"
       },
       "The Meatsticks": {
-        "proj": 123.2,
-        "ml": "-193"
+        "proj": 140.5,
+        "ml": "-154"
       }
     },
     {
       "Butter Boys": {
-        "proj": 122.9,
-        "ml": "+224"
+        "proj": 134.7,
+        "ml": "+2941"
       },
       "KINGS LANDING 🏆": {
-        "proj": 139.9,
-        "ml": "-224"
+        "proj": 197.2,
+        "ml": "-2941"
       }
     },
     {
       "EZ-Bee-Z": {
-        "proj": 101.7,
-        "ml": "+484"
+        "proj": 133.6,
+        "ml": "-329"
       },
       "The Fellowship": {
-        "proj": 134.0,
-        "ml": "-484"
+        "proj": 108.8,
+        "ml": "+329"
       }
     },
     {
       "Health & Wellness": {
-        "proj": 103.4,
-        "ml": "-176"
+        "proj": 126.2,
+        "ml": "-1345"
       },
       "Im so over this": {
-        "proj": 91.4,
-        "ml": "+176"
+        "proj": 75.8,
+        "ml": "+1345"
       }
     },
     {
       "Yugi (Offline until 2029)": {
-        "proj": 101.7,
-        "ml": "+151"
+        "proj": 88.3,
+        "ml": "+225"
       },
       "Trust the process": {
-        "proj": 110.4,
-        "ml": "-151"
+        "proj": 105.3,
+        "ml": "-225"
       }
     }
   ]
