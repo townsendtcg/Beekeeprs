@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beekeeprs pick'em</title>
+<meta name="claude:search" content="An interactive fantasy football playoff bracket challenge, like a March Madness pick'em. Tap a team in each game to fill out an eight-team bracket, see the odds your bracket comes true from a simulation model, then submit it to a shared league leaderboard or copy it to share.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffdf7,#1c1712);--card:light-dark(#fff,#2a221a);--ink:light-dark(#2e1c0c,#fff3d6);--muted:light-dark(#6b5536,#cdb68c);--line:light-dark(#e7d7a8,#4a3a26);--honey:#f5b51b;--comb:light-dark(#ffe8a3,#5a4318);--bad:light-dark(#a8321e,#ff9b85);--good:light-dark(#2f7d4a,#7ad19a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:700;line-height:1.05;margin:0}
+.band{padding-block:clamp(22px,4vw,44px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button,select{font:700 16px "Atkinson Hyperlegible",sans-serif;min-height:44px;border-radius:8px;cursor:pointer}
+button:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--honey);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header.band{background:var(--honey);color:#2e1c0c;padding-bottom:24px}
+header h1{font-size:clamp(38px,6vw,52px)}
+header p{margin:.35em 0 0;max-width:44em;font-size:17px}
+.lk{display:inline-block;margin-top:12px;background:#2e1c0c;color:#ffe8a3;font-weight:700;padding:6px 12px;border-radius:999px;font-size:15px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.tools button{background:#fff8e1;color:#2e1c0c;border:2px solid #2e1c0c;padding:0 14px}
+</style>
+<header class="band"><div class="wrap">
+<div style="font-weight:700;font-size:15px">Serendipitous Beekeeprs · 2026 playoffs</div>
+<h1>Beekeeprs pick'em</h1>
+<p>Tap a team in each game to fill out your bracket. As you pick, the model tells you the odds your bracket comes true, based on 50,000 simulated playoffs.</p>
+<span class="lk" id="lock">Picks lock at kickoff, Thursday Dec 17, 8:15 PM ET</span>
+<div class="tools"><button type="button" id="chalk">Fill with the model's picks</button><button type="button" id="clear">Clear my bracket</button></div>
+</div></header>
+
+<style>
+.bwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:6px}
+#br{display:block;width:100%;min-width:1000px;height:auto}
+#br text{font-family:"Atkinson Hyperlegible",system-ui,sans-serif;pointer-events:none}
+#br .pk{cursor:pointer}
+#br .pk:focus-visible{outline:none}
+#br .pk:focus-visible rect.hit{stroke:var(--honey);stroke-width:3}
+.hint{display:none;color:var(--muted);font-size:14px;margin:6px 0 0}
+@media(max-width:900px){.hint{display:block}}
+</style>
+<section class="band"><div class="wrap">
+<div class="bwrap"><svg id="br" viewBox="0 0 1000 600" role="group" aria-label="Your bracket. Pick a winner in each game."></svg></div>
+<p class="hint">Swipe the bracket sideways to pick the semifinals and final.</p>
+</div></section>
+
+<style>
+.you{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start}
+.odds{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:18px}
+.odds h2{font-size:26px}
+.big{font:700 clamp(40px,7vw,60px)/1 Oswald,sans-serif;margin:10px 0 2px}
+.odds .sub{color:var(--muted)}
+.kv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.kv div{border-top:2px solid var(--line);padding-top:8px}
+.kv small{display:block;color:var(--muted);font-size:14px}
+.kv b{font:700 22px Oswald,sans-serif}
+.picks{margin-top:14px}
+.pl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}
+.pl span{text-align:right;font-weight:700;white-space:nowrap}
+.pl.risk span{color:var(--bad)}
+.sub2{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:18px}
+.sub2 h2{font-size:26px;margin-bottom:8px}
+.sub2 label{display:block;font-weight:700;margin:10px 0 6px}
+.sub2 select{width:100%;padding:0 12px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.sub2 .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.sub2 button{padding:0 16px;border:2px solid var(--ink);background:var(--ink);color:var(--bg)}
+.sub2 button.alt{background:transparent;color:var(--ink)}
+.sub2 button:disabled{opacity:.45;cursor:not-allowed}
+.msg{margin-top:10px;font-size:15px;min-height:1.5em}
+@media(max-width:820px){.you{grid-template-columns:minmax(0,1fr)}.kv{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap you">
+<div class="odds" aria-live="polite">
+<h2>Your bracket's odds</h2>
+<div id="oddsBody"></div>
+</div>
+<div class="sub2">
+<h2>Lock it in</h2>
+<p style="margin:0;color:var(--muted)">Submit to the league board below. One bracket per team, and you can change it until kickoff.</p>
+<label for="team">Which team is yours?</label>
+<select id="team"></select>
+<label for="pin">4-digit PIN</label>
+<input id="pin" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="Pick any 4 numbers" style="width:100%;min-height:44px;font:700 16px 'Atkinson Hyperlegible',sans-serif;padding:0 12px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)">
+<p style="margin:6px 0 0;font-size:14px;color:var(--muted)">The first bracket for a team sets its PIN. Use the same PIN to change your picks before kickoff.</p>
+<div class="row"><button type="button" id="submit">Submit my bracket</button><button type="button" class="alt" id="copy">Copy for the group chat</button></div>
+<div class="msg" id="msg"></div>
+</div>
+</div></section>
+
+<style>
+.lb h2{font-size:30px}
+.lb .sc{overflow-x:auto}
+.lb table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px;min-width:640px}
+.lb th,.lb td{text-align:left;padding:10px 8px;border-top:1px solid var(--line);vertical-align:top}
+.lb th{color:var(--muted);font-weight:700;border-top:0;font-size:14px}
+.lb td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.lb th.n{text-align:right}
+.lb tr.model td{color:var(--muted)}
+.lb tr.mine td{background:var(--comb)}
+.lb small{display:block;color:var(--muted);font-size:13px}
+.empty{color:var(--muted);padding:14px 0}
+.scoring{color:var(--muted);font-size:14px;margin-top:10px}
+</style>
+<section class="band lb"><div class="wrap">
+<h2>League board</h2>
+<p class="scoring">Scoring: 1 point per round one winner, 2 per finalist, 4 for the champion, 1 for the toilet bowl. 13 is perfect. Until games are played, the board ranks brackets by expected points.</p>
+<div class="sc"><table><thead><tr><th>Team</th><th>Champion</th><th>Final</th><th>Toilet bowl</th><th class="n">Points</th><th class="n">Expected</th><th class="n">Perfect odds</th></tr></thead><tbody id="lbBody"><tr><td colspan="7" class="empty">Loading the league's brackets...</td></tr></tbody></table></div>
+<p class="scoring">Odds come from every game simulated with Sleeper player projections as of Dec 15, checked against Weeks 1 to 14, with random injuries and each manager's usual lineup misses built in.</p>
+</div></section>
+
+<script>
+{
+const D={"teams": {"2": {"id": 2, "name": "Health & Wellness", "mgr": "Lilsteazy21", "seed": 1, "rec": "11-3", "proj": [115.4, 116.8, 115.1], "r1": 0.49318, "fin": 0.17668, "champ": 0.03306}, "10": {"id": 10, "name": "The Fellowship", "mgr": "Yaak", "seed": 2, "rec": "10-4", "proj": [137.4, 151.4, 153.8], "r1": 0.8272, "fin": 0.5212, "champ": 0.41034}, "9": {"id": 9, "name": "KINGS LANDING", "mgr": "ATowns", "seed": 3, "rec": "9-5", "proj": [144.5, 139.8, 147.1], "r1": 0.85668, "fin": 0.39802, "champ": 0.29586}, "6": {"id": 6, "name": "The Meatsticks", "mgr": "Bigmeatstick", "seed": 4, "rec": "8-6", "proj": [134.6, 132.6, 131.2], "r1": 0.63592, "fin": 0.4549, "champ": 0.15868}, "5": {"id": 5, "name": "Butter Boys", "mgr": "CaptButter", "seed": 5, "rec": "7-7", "proj": [122.8, 124.0, 116.5], "r1": 0.36408, "fin": 0.22096, "champ": 0.04642}, "7": {"id": 7, "name": "Trust the process", "mgr": "Brooksy3", "seed": 6, "rec": "7-7", "proj": [107.6, 117.4, 115.2], "r1": 0.14332, "fin": 0.0353, "champ": 0.01532}, "4": {"id": 4, "name": "Yugi (2026 League Winner)", "mgr": "brenangell", "seed": 7, "rec": "6-8", "proj": [105.8, 113.8, 105.5], "r1": 0.1728, "fin": 0.04548, "champ": 0.01446}, "3": {"id": 3, "name": "Mr. Facilitator(Poop Era)", "mgr": "SteveFromMinecraft", "seed": 8, "rec": "5-9", "proj": [115.9, 110.5, 111.5], "r1": 0.50682, "fin": 0.14746, "champ": 0.02586}}, "r1": [{"a": 2, "b": 3, "pa": 0.49318, "week": 15}, {"a": 6, "b": 5, "pa": 0.63592, "week": 15}, {"a": 9, "b": 7, "pa": 0.85668, "week": 15}, {"a": 10, "b": 4, "pa": 0.8272, "week": 15}], "semi": [[{"a": 6, "b": 3, "chance": 0.32229697440000005, "pa": 0.7415833333333333}, {"a": 2, "b": 6, "chance": 0.31362302560000005, "pa": 0.31583333333333335}, {"a": 5, "b": 3, "chance": 0.18452302560000003, "pa": 0.6385000000000001}, {"a": 2, "b": 5, "chance": 0.1795569744, "pa": 0.4195833333333333}], [{"a": 10, "b": 9, "chance": 0.708645696, "pa": 0.6075833333333334}, {"a": 9, "b": 4, "chance": 0.148034304, "pa": 0.7779166666666667}, {"a": 10, "b": 7, "chance": 0.11855430400000001, "pa": 0.8116666666666666}, {"a": 7, "b": 4, "chance": 0.024765696, "pa": 0.5476666666666666}]], "fin": [{"a": 10, "b": 6, "chance": 0.23709388, "pa": 0.7052499999999999}, {"a": 9, "b": 6, "chance": 0.181059298, "pa": 0.6547499999999999}, {"a": 10, "b": 5, "chance": 0.115164352, "pa": 0.83875}, {"a": 2, "b": 10, "chance": 0.092085616, "pa": 0.1405}, {"a": 9, "b": 5, "chance": 0.08794649919999999, "pa": 0.79875}, {"a": 10, "b": 3, "chance": 0.076856152, "pa": 0.862375}, {"a": 2, "b": 9, "chance": 0.0703221736, "pa": 0.17775}, {"a": 9, "b": 3, "chance": 0.0586920292, "pa": 0.836875}, {"a": 6, "b": 4, "chance": 0.020688852, "pa": 0.78375}, {"a": 6, "b": 7, "chance": 0.01605797, "pa": 0.6885}, {"a": 5, "b": 4, "chance": 0.0100492608, "pa": 0.60675}, {"a": 2, "b": 4, "chance": 0.0080354064, "pa": 0.5925}, {"a": 5, "b": 7, "chance": 0.007799888, "pa": 0.4965}, {"a": 4, "b": 3, "chance": 0.0067064808, "pa": 0.42262500000000003}, {"a": 2, "b": 7, "chance": 0.0062368039999999994, "pa": 0.474875}, {"a": 7, "b": 3, "chance": 0.005205338, "pa": 0.55825}], "paths": {"2": {"r1": {"opp": 3, "p": 0.49318}, "semi": {"opp": 6, "p": 0.31583333333333335, "reach": 0.49318}, "final": {"opp": 10, "p": 0.1405, "reach": 0.17668}, "champ": 0.03306}, "10": {"r1": {"opp": 4, "p": 0.8272}, "semi": {"opp": 9, "p": 0.6075833333333334, "reach": 0.8272}, "final": {"opp": 6, "p": 0.7052499999999999, "reach": 0.5212}, "champ": 0.41034}, "9": {"r1": {"opp": 7, "p": 0.85668}, "semi": {"opp": 10, "p": 0.3924166666666667, "reach": 0.85668}, "final": {"opp": 6, "p": 0.6547499999999999, "reach": 0.39802}, "champ": 0.29586}, "6": {"r1": {"opp": 5, "p": 0.63592}, "semi": {"opp": 3, "p": 0.7415833333333333, "reach": 0.63592}, "final": {"opp": 10, "p": 0.29475, "reach": 0.4549}, "champ": 0.15868}, "5": {"r1": {"opp": 6, "p": 0.36408}, "semi": {"opp": 3, "p": 0.6385000000000001, "reach": 0.36408}, "final": {"opp": 10, "p": 0.16125, "reach": 0.22096}, "champ": 0.04642}, "7": {"r1": {"opp": 9, "p": 0.14332}, "semi": {"opp": 10, "p": 0.18833333333333332, "reach": 0.14332}, "final": {"opp": 6, "p": 0.3115, "reach": 0.0353}, "champ": 0.01532}, "4": {"r1": {"opp": 10, "p": 0.1728}, "semi": {"opp": 9, "p": 0.2220833333333333, "reach": 0.1728}, "final": {"opp": 6, "p": 0.21625000000000005, "reach": 0.04548}, "champ": 0.01446}, "3": {"r1": {"opp": 2, "p": 0.50682}, "semi": {"opp": 6, "p": 0.2584166666666667, "reach": 0.50682}, "final": {"opp": 10, "p": 0.137625, "reach": 0.14746}, "champ": 0.02586}}, "chalk": {"r1": [3, 6, 9, 10], "semi": [6, 10], "final": [10, 6], "champ": 10}, "N": 50000};
+const T=D.teams, LOCK=Date.UTC(2026,11,18,1,15);
+const SHORT={2:'Health & Wellness',3:'Mr. Facilitator',4:'Yugi',5:'Butter Boys',6:'The Meatsticks',7:'Trust the process',9:'Kings Landing',10:'The Fellowship',1:'EZ-Bee-Z',8:'This sucks'};
+const ALL=[1,2,3,4,5,6,7,8,9,10];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ml=p=>{p=Math.min(Math.max(p,.01),.99);return p>=.5?'−'+Math.round(100*p/(1-p)):'+'+Math.round(100*(1-p)/p)};
+const pct=p=>p>=.1?(p*100).toFixed(0)+'%':p>=.01?(p*100).toFixed(1)+'%':(p*100).toFixed(2)+'%';
+const oneIn=p=>p>0?'1 in '+Math.round(1/p).toLocaleString():'';
+// head to head tables
+const H16={},H17={};
+D.semi.flat().forEach(o=>{H16[o.a+'-'+o.b]=o.pa;H16[o.b+'-'+o.a]=1-o.pa});
+D.fin.forEach(o=>{H17[o.a+'-'+o.b]=o.pa;H17[o.b+'-'+o.a]=1-o.pa});
+const R1=D.r1.map(g=>[g.a,g.b]), P1={};D.r1.forEach(g=>{P1[g.a]=g.pa;P1[g.b]=1-g.pa});
+const pw=(rd,t,o)=>rd===0?P1[t]:rd===1?H16[t+'-'+o]:rd===2?H17[t+'-'+o]:(t===TB.a?TB.pa:1-TB.pa);
+const TB={a:1,b:8,pa:0.659},TBR={1:'4-10',8:'3-11'};
+const empty=()=>({r1:[0,0,0,0],s:[0,0],c:0,tb:0});
+let picks=empty();
+try{const v=JSON.parse(localStorage.getItem('pk-picks')||'null');if(v&&v.r1)picks={tb:0,...v}}catch(e){}
+const save=()=>{try{localStorage.setItem('pk-picks',JSON.stringify(picks))}catch(e){}};
+const locked=()=>Date.now()>=LOCK;
+const slots=p=>({s:[[p.r1[0],p.r1[1]],[p.r1[2],p.r1[3]]],f:[p.s[0],p.s[1]]});
+function setPick(rd,i,t){
+  if(locked())return;
+  if(rd===0){const old=picks.r1[i];picks.r1[i]=t;const j=i<2?0:1;if(old&&old!==t){if(picks.s[j]===old)picks.s[j]=0;if(picks.c===old)picks.c=0}}
+  if(rd===1){const old=picks.s[i];picks.s[i]=t;if(old&&old!==t&&picks.c===old)picks.c=0}
+  if(rd===2)picks.c=t;
+  if(rd===3)picks.tb=t;
+  save();render();
+}
+function stats(p){
+  const sl=slots(p);let prob=1,steps=[],done=true,exp=0;
+  R1.forEach((g,i)=>{const t=p.r1[i];if(!t){done=false;return}const o=g[0]===t?g[1]:g[0],q=pw(0,t,o);prob*=q;steps.push({rd:'Week 15',t,o,q});exp+=q});
+  sl.s.forEach((g,i)=>{const t=p.s[i];if(!t||!g[0]||!g[1]){done=false;return}const o=g[0]===t?g[1]:g[0],q=pw(1,t,o);prob*=q;steps.push({rd:'Semifinal',t,o,q});exp+=2*T[t].fin});
+  const t=p.c;if(t&&sl.f[0]&&sl.f[1]){const o=sl.f[0]===t?sl.f[1]:sl.f[0],q=pw(2,t,o);prob*=q;steps.push({rd:'Final',t,o,q});exp+=4*T[t].champ}else done=false;
+  if(p.tb){const o=p.tb===TB.a?TB.b:TB.a,q=pw(3,p.tb,o);prob*=q;steps.push({rd:'Toilet bowl',t:p.tb,o,q});exp+=q}else done=false;
+  return {prob,steps,done,exp};
+}
+const chalk=(()=>{const p=empty();R1.forEach((g,i)=>p.r1[i]=P1[g[0]]>=.5?g[0]:g[1]);const s=slots(p);s.s.forEach((g,i)=>p.s[i]=pw(1,g[0],g[1])>=.5?g[0]:g[1]);const f=slots(p).f;p.c=pw(2,f[0],f[1])>=.5?f[0]:f[1];p.tb=TB.pa>=.5?TB.a:TB.b;return p})();
+const CH=stats(chalk);
+
+// bracket drawing
+const BW=232,BH=92,X=[8,286,564,808],YR1=[110,245,400,535],YS=[178,468],YF=323;
+function slotBox(x,yc,rd,idx,pair,label,pick){
+  const y=yc-BH/2;let s=`<text x="${x+2}" y="${y-8}" font-size="14" fill="var(--muted)">${esc(label)}</text><rect x="${x}" y="${y}" width="${BW}" height="${BH}" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="2"/>`;
+  pair.forEach((t,i)=>{
+    const ry=y+i*BH/2,h=BH/2;
+    if(i)s+=`<line x1="${x}" y1="${ry}" x2="${x+BW}" y2="${ry}" stroke="var(--line)"/>`;
+    if(!t){s+=`<text x="${x+16}" y="${ry+28}" font-size="14" fill="var(--muted)">${rd===1?'Pick round one first':'Pick the semis first'}</text>`;return}
+    const o=pair[1-i],q=o?pw(rd,t,o):null,on=pick===t,lost=pick&&pick!==t;
+    s+=`<g class="pk" role="button" tabindex="${locked()?-1:0}" aria-pressed="${on}" aria-label="Pick ${esc(SHORT[t])}${q!=null?', '+pct(q)+' to win':''}" data-rd="${rd}" data-i="${idx}" data-t="${t}"><rect class="hit" x="${x+2}" y="${ry+(i?1:2)}" width="${BW-4}" height="${h-3}" rx="${i?0:8}" fill="${on?'var(--honey)':'transparent'}" stroke="none"/>`;
+    s+=`<text x="${x+14}" y="${ry+29}" font-size="15" font-weight="700" fill="${on?'#2e1c0c':'var(--muted)'}" text-anchor="middle">${T[t]?T[t].seed:'\u{1F6BD}'}</text><text x="${x+28}" y="${ry+22}" font-size="14.5" font-weight="700" fill="${on?'#2e1c0c':lost?'var(--muted)':'var(--ink)'}" ${lost?'text-decoration="line-through"':''}>${esc(SHORT[t])}</text><text x="${x+28}" y="${ry+38}" font-size="13" fill="${on?'#2e1c0c':'var(--muted)'}">${T[t]?T[t].rec:TBR[t]}${q!=null?', '+pct(q)+' to win':''}</text>`;
+    if(q!=null)s+=`<text x="${x+BW-12}" y="${ry+29}" font-family="Oswald,Arial Narrow,sans-serif" font-size="19" font-weight="700" fill="${on?'#2e1c0c':'var(--ink)'}" text-anchor="end">${ml(q)}</text>`;
+    s+=`</g>`;
+  });
+  return s;
+}
+const link=(x1,y1,x2,y2,on)=>{const xm=(x1+x2)/2;return `<path d="M${x1},${y1} H${xm} V${y2} H${x2}" fill="none" stroke="${on?'var(--honey)':'var(--line)'}" stroke-width="${on?4:2}" stroke-linejoin="round"/>`};
+const H=(x,t)=>`<text x="${x}" y="24" font-family="Oswald,sans-serif" font-size="20" font-weight="700" fill="var(--ink)">${t}</text>`;
+function drawBracket(){
+  const sl=slots(picks);let s=H(X[0],'Round one · Week 15')+H(X[1],'Semifinals · Week 16')+H(X[2],'Final · Week 17');
+  R1.forEach((g,i)=>s+=link(X[0]+BW,YR1[i],X[1],YS[i<2?0:1],!!picks.r1[i]));
+  sl.s.forEach((g,i)=>s+=link(X[1]+BW,YS[i],X[2],YF,!!picks.s[i]));
+  s+=link(X[2]+BW,YF,X[3],YF,!!picks.c);
+  const L=['1 vs 8','4 vs 5','3 vs 6','2 vs 7'];
+  R1.forEach((g,i)=>s+=slotBox(X[0],YR1[i],0,i,g,'Game '+(i+1)+', '+L[i],picks.r1[i]));
+  sl.s.forEach((g,i)=>s+=slotBox(X[1],YS[i],1,i,g,'Semifinal '+(i+1),picks.s[i]));
+  s+=slotBox(X[2],YF,2,0,sl.f,'Title game',picks.c);
+  s+=slotBox(X[2],545,3,0,[TB.a,TB.b],'Toilet bowl · Week 15 · 1 point',picks.tb);
+  const c=picks.c;
+  s+=`<g transform="translate(${X[3]} ${YF-72})"><rect width="184" height="144" rx="14" fill="${c?'var(--honey)':'var(--card)'}" stroke="${c?'none':'var(--line)'}" stroke-width="2"/><path d="M72,22 h40 v14 q0,22 -20,24 q-20,-2 -20,-24z M86,60 h12 v12 h-12z M78,72 h28 v7 h-28z" fill="${c?'#2e1c0c':'var(--line)'}"/><text x="92" y="100" text-anchor="middle" font-size="13" fill="${c?'#2e1c0c':'var(--muted)'}">Your champion</text><text x="92" y="120" text-anchor="middle" font-size="16" font-weight="700" fill="${c?'#2e1c0c':'var(--muted)'}">${c?esc(SHORT[c]):'Not picked yet'}</text>${c?`<text x="92" y="137" text-anchor="middle" font-size="13" fill="#2e1c0c">${pct(T[c].champ)} title odds</text>`:''}</g>`;
+  document.getElementById('br').innerHTML=s;
+}
+document.getElementById('br').addEventListener('click',e=>{const g=e.target.closest('.pk');if(g)setPick(+g.dataset.rd,+g.dataset.i,+g.dataset.t)});
+document.getElementById('br').addEventListener('keydown',e=>{const g=e.target.closest&&e.target.closest('.pk');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();const k=[g.dataset.rd,g.dataset.i,g.dataset.t];setPick(+k[0],+k[1],+k[2]);const n=document.querySelector(`.pk[data-rd="${k[0]}"][data-i="${k[1]}"][data-t="${k[2]}"]`);if(n)n.focus()}});
+
+function drawOdds(){
+  const st=stats(picks),el=document.getElementById('oddsBody');
+  const n=picks.r1.filter(Boolean).length+picks.s.filter(Boolean).length+(picks.c?1:0)+(picks.tb?1:0);
+  if(!n){el.innerHTML=`<p class="sub" style="margin-top:8px">Start picking to see your odds. The model's own bracket has a ${pct(CH.prob)} chance of being perfect, about ${oneIn(CH.prob)}.</p>`;return}
+  const risk=st.steps.length?st.steps.reduce((a,b)=>b.q<a.q?b:a):null;
+  const ratio=st.done&&st.prob>0?CH.prob/st.prob:0;
+  el.innerHTML=`<div class="big">${st.done?pct(st.prob):n+' of 8 picked'}</div><div class="sub">${st.done?`Chance your bracket is perfect, ${oneIn(st.prob)}.${ratio>1.05?` The model's bracket is ${ratio.toFixed(1)}x more likely.`:ratio>0&&ratio<=1.05?' That matches the model\'s own bracket.':''}`:'Finish all 8 picks, toilet bowl included, to see your perfect-bracket odds.'}</div>
+  <div class="kv"><div><small>Expected points</small><b>${st.exp.toFixed(1)}</b> <small>model's bracket: ${CH.exp.toFixed(1)}</small></div><div><small>Your champion</small><b>${picks.c?pct(T[picks.c].champ):'None yet'}</b> <small>to win it all</small></div><div><small>Biggest gamble</small><b>${risk?pct(risk.q):'None yet'}</b> <small>${risk?esc(SHORT[risk.t])+' over '+esc(SHORT[risk.o]):''}</small></div></div>
+  <div class="picks">${st.steps.map(s=>`<div class="pl${s===risk&&s.q<.5?' risk':''}"><div>${s.rd}: <b>${esc(SHORT[s.t])}</b> over ${esc(SHORT[s.o])}</div><span>${ml(s.q)} · ${pct(s.q)}</span></div>`).join('')}</div>`;
+}
+const tsel=document.getElementById('team');
+tsel.innerHTML='<option value="">Choose your team</option>'+ALL.map(t=>`<option value="${t}">${esc(SHORT[t])}</option>`).join('');
+try{const v=localStorage.getItem('pk-team');if(v)tsel.value=v}catch(e){}
+tsel.addEventListener('change',()=>{try{localStorage.setItem('pk-team',tsel.value)}catch(e){};updateButtons()});
+function updateButtons(){const st=stats(picks);document.getElementById('submit').disabled=!st.done||!tsel.value||locked()||!pinEl||pinEl.value.length!==4;document.getElementById('copy').disabled=!st.done}
+const msg=t=>{document.getElementById('msg').textContent=t};
+function render(){drawBracket();drawOdds();updateButtons()}
+document.getElementById('chalk').addEventListener('click',()=>{if(locked())return;picks=JSON.parse(JSON.stringify(chalk));save();render()});
+document.getElementById('clear').addEventListener('click',()=>{if(locked())return;picks=empty();save();render()});
+document.getElementById('copy').addEventListener('click',async()=>{
+  const st=stats(picks),sl=slots(picks);if(!st.done)return;
+  const txt=`My Beekeeprs bracket:\nRound one: ${picks.r1.map(t=>SHORT[t]).join(', ')}\nFinal: ${SHORT[sl.f[0]]} vs ${SHORT[sl.f[1]]}\nChampion: ${SHORT[picks.c]}\nToilet bowl: ${SHORT[picks.tb]}\nOdds it's perfect: ${pct(st.prob)} (${oneIn(st.prob)})`;
+  try{await navigator.clipboard.writeText(txt);msg('Copied. Paste it in the group chat.')}catch(e){msg('Copy did not work here. Your picks: '+txt.replace(/\n/g,' | '))}
+});
+if(locked()){document.getElementById('lock').textContent='Picks are locked. Games are underway.';document.getElementById('chalk').disabled=true;document.getElementById('clear').disabled=true}
+
+// shared board (Townsend hub endpoint)
+const API='https://ebay.townsendtcg.com/pickem';
+let db=true,myId=null,entries=[],results=null,boardErr=false;
+const pinEl=document.getElementById('pin');
+pinEl.addEventListener('input',()=>{pinEl.value=pinEl.value.replace(/\D/g,'').slice(0,4);updateButtons()});
+function score(p){if(!results)return null;let s=0;(results.r1||[]).forEach((w,i)=>{if(w&&p.r1[i]===w)s+=1});const fin=results.final||[];p.s.forEach(t=>{if(t&&fin.includes(t))s+=2});if(results.champ&&p.c===results.champ)s+=4;if(results.tb&&p.tb===results.tb)s+=1;return s}
+function drawBoard(){
+  const body=document.getElementById('lbBody');myId=tsel.value?+tsel.value:null;
+  const all=entries.map(r=>({...r,st:stats(r.picks),pts:score(r.picks)}));
+  all.push({team:0,picks:chalk,st:CH,pts:score(chalk),model:1});
+  all.sort((a,b)=>(b.pts??0)-(a.pts??0)||b.st.exp-a.st.exp);
+  body.innerHTML=all.map(r=>{const f=slots(r.picks).f;return `<tr class="${r.model?'model':''}${!r.model&&r.team===myId?' mine':''}"><td>${r.model?'The model':`<b>${esc(SHORT[r.team]||'Unknown team')}</b>`}</td><td>${esc(SHORT[r.picks.c]||'')}</td><td>${esc(SHORT[f[0]]||'')} vs ${esc(SHORT[f[1]]||'')}</td><td>${esc(SHORT[r.picks.tb]||'')}</td><td class="n">${r.pts??'-'}</td><td class="n">${r.st.exp.toFixed(1)}</td><td class="n">${pct(r.st.prob)}</td></tr>`}).join('')+(boardErr?'<tr><td colspan="7" class="empty">Couldn\'t reach the league board right now. You can still copy your bracket to the group chat.</td></tr>':entries.length?'':'<tr><td colspan="7" class="empty">No brackets submitted yet. Be the first.</td></tr>');
+}
+async function loadBoard(){
+  try{const ctl=new AbortController();setTimeout(()=>ctl.abort(),10000);const r=await fetch(API,{signal:ctl.signal,cache:'no-store'});const j=await r.json();entries=(j.entries||[]).filter(e=>e.picks&&e.picks.r1);boardErr=false}catch(e){boardErr=true}
+  try{const r=await fetch('results.json',{cache:'no-store'});if(r.ok)results=await r.json()}catch(e){}
+  drawBoard();
+}
+document.getElementById('submit').addEventListener('click',async()=>{
+  if(locked())return;const st=stats(picks);if(!st.done||!tsel.value||pinEl.value.length!==4)return;
+  msg('Saving...');document.getElementById('submit').disabled=true;
+  try{const r=await fetch(API,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({team:+tsel.value,pin:pinEl.value,picks:{r1:picks.r1.slice(),s:picks.s.slice(),c:picks.c,tb:picks.tb}})});const j=await r.json();
+    if(j.ok){entries=(j.entries||[]).filter(e=>e.picks&&e.picks.r1);boardErr=false;drawBoard();msg(j.updated?'Updated. You can still change it until kickoff Thursday.':'Saved. You can change it until kickoff Thursday with the same PIN.')}else msg(j.error||'Could not save. Try again.')}
+  catch(e){msg('Could not reach the league board. Copy your bracket to the group chat instead.')}
+  updateButtons();
+});
+tsel.addEventListener('change',drawBoard);
+render();drawBoard();loadBoard();setInterval(loadBoard,60000);
+}
+</script>
+</body>
+</html>
