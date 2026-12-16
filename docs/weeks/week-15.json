@@ -1,0 +1,240 @@
+{
+  "preview_week": 15,
+  "completed_week": 14,
+  "rankings": {
+    "EZ-Bee-Z": {
+      "w": 4,
+      "l": 10,
+      "t": 0,
+      "pf": 1359.2,
+      "pa": 1745.5,
+      "apw": 39,
+      "apl": 87,
+      "score": 0.3587,
+      "xw": 4.3333,
+      "strength": 111.06,
+      "luck": -0.3333,
+      "rank": 9
+    },
+    "Health & Wellness": {
+      "w": 11,
+      "l": 3,
+      "t": 0,
+      "pf": 1586.42,
+      "pa": 1360.94,
+      "apw": 57,
+      "apl": 69,
+      "score": 0.5132,
+      "xw": 6.3333,
+      "strength": 116.61,
+      "luck": 4.6667,
+      "rank": 5
+    },
+    "Mr. Facilitator(Poop Era)": {
+      "w": 5,
+      "l": 9,
+      "t": 0,
+      "pf": 1581.0,
+      "pa": 1598.56,
+      "apw": 53,
+      "apl": 73,
+      "score": 0.4365,
+      "xw": 5.8889,
+      "strength": 119.23,
+      "luck": -0.8889,
+      "rank": 7
+    },
+    "Yugi (2026 League Winner)": {
+      "w": 6,
+      "l": 8,
+      "t": 0,
+      "pf": 1425.58,
+      "pa": 1611.64,
+      "apw": 43,
+      "apl": 83,
+      "score": 0.3856,
+      "xw": 4.7778,
+      "strength": 109.49,
+      "luck": 1.2222,
+      "rank": 8
+    },
+    "Butter Boys": {
+      "w": 7,
+      "l": 7,
+      "t": 0,
+      "pf": 1694.4,
+      "pa": 1724.76,
+      "apw": 68,
+      "apl": 58,
+      "score": 0.5339,
+      "xw": 7.5556,
+      "strength": 128.16,
+      "luck": -0.5556,
+      "rank": 4
+    },
+    "The Meatsticks": {
+      "w": 8,
+      "l": 6,
+      "t": 0,
+      "pf": 1714.04,
+      "pa": 1527.18,
+      "apw": 81,
+      "apl": 45,
+      "score": 0.6028,
+      "xw": 9.0,
+      "strength": 139.38,
+      "luck": -1.0,
+      "rank": 3
+    },
+    "Trust the process": {
+      "w": 7,
+      "l": 7,
+      "t": 0,
+      "pf": 1576.24,
+      "pa": 1515.36,
+      "apw": 60,
+      "apl": 66,
+      "score": 0.4606,
+      "xw": 6.6667,
+      "strength": 111.48,
+      "luck": 0.3333,
+      "rank": 6
+    },
+    "This sucks": {
+      "w": 3,
+      "l": 11,
+      "t": 0,
+      "pf": 1398.84,
+      "pa": 1645.44,
+      "apw": 41,
+      "apl": 85,
+      "score": 0.3102,
+      "xw": 4.5556,
+      "strength": 98.43,
+      "luck": -1.5556,
+      "rank": 10
+    },
+    "KINGS LANDING 🏆": {
+      "w": 9,
+      "l": 5,
+      "t": 0,
+      "pf": 1832.76,
+      "pa": 1690.14,
+      "apw": 89,
+      "apl": 37,
+      "score": 0.6838,
+      "xw": 9.8889,
+      "strength": 149.47,
+      "luck": -0.8889,
+      "rank": 2
+    },
+    "The Fellowship": {
+      "w": 10,
+      "l": 4,
+      "t": 0,
+      "pf": 1984.06,
+      "pa": 1733.02,
+      "apw": 99,
+      "apl": 27,
+      "score": 0.7108,
+      "xw": 11.0,
+      "strength": 141.7,
+      "luck": -1.0,
+      "rank": 1
+    }
+  },
+  "optimal": {
+    "The Meatsticks": {
+      "actual": 140.54,
+      "best": 167.08
+    },
+    "Mr. Facilitator(Poop Era)": {
+      "actual": 121.78,
+      "best": 126.78
+    },
+    "KINGS LANDING 🏆": {
+      "actual": 197.24,
+      "best": 224.88
+    },
+    "Butter Boys": {
+      "actual": 134.68,
+      "best": 142.0
+    },
+    "EZ-Bee-Z": {
+      "actual": 131.64,
+      "best": 150.84
+    },
+    "The Fellowship": {
+      "actual": 108.82,
+      "best": 127.52
+    },
+    "Health & Wellness": {
+      "actual": 126.16,
+      "best": 127.66
+    },
+    "This sucks": {
+      "actual": 71.94,
+      "best": 99.92
+    },
+    "Trust the process": {
+      "actual": 114.44,
+      "best": 143.84
+    },
+    "Yugi (2026 League Winner)": {
+      "actual": 88.26,
+      "best": 122.2
+    }
+  },
+  "preview": [
+    {
+      "Mr. Facilitator(Poop Era)": {
+        "proj": 118.6,
+        "ml": "+105"
+      },
+      "Butter Boys": {
+        "proj": 119.7,
+        "ml": "-105"
+      }
+    },
+    {
+      "The Meatsticks": {
+        "proj": 139.4,
+        "ml": "+109"
+      },
+      "The Fellowship": {
+        "proj": 141.2,
+        "ml": "-109"
+      }
+    },
+    {
+      "This sucks": {
+        "proj": 90.8,
+        "ml": "+2033"
+      },
+      "KINGS LANDING 🏆": {
+        "proj": 147.8,
+        "ml": "-2033"
+      }
+    },
+    {
+      "EZ-Bee-Z": {
+        "proj": 110.5,
+        "ml": "-166"
+      },
+      "Trust the process": {
+        "proj": 99.7,
+        "ml": "+166"
+      }
+    },
+    {
+      "Health & Wellness": {
+        "proj": 116.6,
+        "ml": "-170"
+      },
+      "Yugi (2026 League Winner)": {
+        "proj": 105.4,
+        "ml": "+170"
+      }
+    }
+  ]
+}
