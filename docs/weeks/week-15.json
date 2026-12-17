@@ -10,9 +10,9 @@
       "pa": 1745.5,
       "apw": 39,
       "apl": 87,
-      "score": 0.3587,
+      "score": 0.3657,
       "xw": 4.3333,
-      "strength": 111.06,
+      "strength": 112.86,
       "luck": -0.3333,
       "rank": 9
     },
@@ -24,9 +24,9 @@
       "pa": 1360.94,
       "apw": 57,
       "apl": 69,
-      "score": 0.5132,
+      "score": 0.4991,
       "xw": 6.3333,
-      "strength": 116.61,
+      "strength": 110.04,
       "luck": 4.6667,
       "rank": 5
     },
@@ -38,9 +38,9 @@
       "pa": 1598.56,
       "apw": 53,
       "apl": 73,
-      "score": 0.4365,
+      "score": 0.437,
       "xw": 5.8889,
-      "strength": 119.23,
+      "strength": 118.61,
       "luck": -0.8889,
       "rank": 7
     },
@@ -52,9 +52,9 @@
       "pa": 1611.64,
       "apw": 43,
       "apl": 83,
-      "score": 0.3856,
+      "score": 0.3841,
       "xw": 4.7778,
-      "strength": 109.49,
+      "strength": 107.79,
       "luck": 1.2222,
       "rank": 8
     },
@@ -66,9 +66,9 @@
       "pa": 1724.76,
       "apw": 68,
       "apl": 58,
-      "score": 0.5339,
+      "score": 0.5404,
       "xw": 7.5556,
-      "strength": 128.16,
+      "strength": 130.19,
       "luck": -0.5556,
       "rank": 4
     },
@@ -80,9 +80,9 @@
       "pa": 1527.18,
       "apw": 81,
       "apl": 45,
-      "score": 0.6028,
+      "score": 0.6082,
       "xw": 9.0,
-      "strength": 139.38,
+      "strength": 141.3,
       "luck": -1.0,
       "rank": 3
     },
@@ -94,9 +94,9 @@
       "pa": 1515.36,
       "apw": 60,
       "apl": 66,
-      "score": 0.4606,
+      "score": 0.4629,
       "xw": 6.6667,
-      "strength": 111.48,
+      "strength": 111.4,
       "luck": 0.3333,
       "rank": 6
     },
@@ -108,9 +108,9 @@
       "pa": 1645.44,
       "apw": 41,
       "apl": 85,
-      "score": 0.3102,
+      "score": 0.3117,
       "xw": 4.5556,
-      "strength": 98.43,
+      "strength": 97.65,
       "luck": -1.5556,
       "rank": 10
     },
@@ -122,13 +122,13 @@
       "pa": 1690.14,
       "apw": 89,
       "apl": 37,
-      "score": 0.6838,
+      "score": 0.6823,
       "xw": 9.8889,
-      "strength": 149.47,
+      "strength": 148.82,
       "luck": -0.8889,
       "rank": 2
     },
-    "The Fellowship": {
+    "The Rumbling": {
       "w": 10,
       "l": 4,
       "t": 0,
@@ -136,9 +136,9 @@
       "pa": 1733.02,
       "apw": 99,
       "apl": 27,
-      "score": 0.7108,
+      "score": 0.7046,
       "xw": 11.0,
-      "strength": 141.7,
+      "strength": 139.0,
       "luck": -1.0,
       "rank": 1
     }
@@ -164,7 +164,7 @@
       "actual": 131.64,
       "best": 150.84
     },
-    "The Fellowship": {
+    "The Rumbling": {
       "actual": 108.82,
       "best": 127.52
     },
@@ -187,53 +187,53 @@
   },
   "preview": [
     {
+      "Health & Wellness": {
+        "proj": 109.3,
+        "ml": "+150"
+      },
       "Mr. Facilitator(Poop Era)": {
-        "proj": 118.6,
-        "ml": "+105"
-      },
+        "proj": 117.9,
+        "ml": "-150"
+      }
+    },
+    {
       "Butter Boys": {
-        "proj": 119.7,
-        "ml": "-105"
-      }
-    },
-    {
-      "The Meatsticks": {
-        "proj": 139.4,
-        "ml": "+109"
+        "proj": 127.8,
+        "ml": "+188"
       },
-      "The Fellowship": {
+      "The Meatsticks": {
         "proj": 141.2,
-        "ml": "-109"
+        "ml": "-188"
       }
     },
     {
-      "This sucks": {
-        "proj": 90.8,
-        "ml": "+2033"
+      "Trust the process": {
+        "proj": 107.1,
+        "ml": "+756"
       },
       "KINGS LANDING 🏆": {
-        "proj": 147.8,
-        "ml": "-2033"
+        "proj": 147.6,
+        "ml": "-756"
+      }
+    },
+    {
+      "Yugi (2026 League Winner)": {
+        "proj": 107.6,
+        "ml": "+415"
+      },
+      "The Rumbling": {
+        "proj": 137.0,
+        "ml": "-415"
       }
     },
     {
       "EZ-Bee-Z": {
-        "proj": 110.5,
-        "ml": "-166"
+        "proj": 112.5,
+        "ml": "-285"
       },
-      "Trust the process": {
-        "proj": 99.7,
-        "ml": "+166"
-      }
-    },
-    {
-      "Health & Wellness": {
-        "proj": 116.6,
-        "ml": "-170"
-      },
-      "Yugi (2026 League Winner)": {
-        "proj": 105.4,
-        "ml": "+170"
+      "This sucks": {
+        "proj": 90.6,
+        "ml": "+285"
       }
     }
   ]
