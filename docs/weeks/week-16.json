@@ -1,0 +1,189 @@
+{
+  "preview_week": 16,
+  "completed_week": 15,
+  "rankings": {
+    "EZ-Bee-Z": {
+      "w": 5,
+      "l": 10,
+      "t": 0,
+      "pf": 1487.4,
+      "pa": 1804.46,
+      "apw": 46,
+      "apl": 89,
+      "score": 0.3797,
+      "xw": 5.1111,
+      "strength": 108.82,
+      "luck": -0.1111,
+      "rank": 9
+    },
+    "Health & Wellness": {
+      "w": 11,
+      "l": 4,
+      "t": 0,
+      "pf": 1699.2,
+      "pa": 1481.34,
+      "apw": 61,
+      "apl": 74,
+      "score": 0.508,
+      "xw": 6.7778,
+      "strength": 117.02,
+      "luck": 4.2222,
+      "rank": 5
+    },
+    "Mrs. Facilitator (GOAT)": {
+      "w": 6,
+      "l": 9,
+      "t": 0,
+      "pf": 1701.4,
+      "pa": 1711.34,
+      "apw": 58,
+      "apl": 77,
+      "score": 0.4309,
+      "xw": 6.4444,
+      "strength": 110.26,
+      "luck": -0.4444,
+      "rank": 7
+    },
+    "Yugi (2026 League Winner)": {
+      "w": 6,
+      "l": 9,
+      "t": 0,
+      "pf": 1530.78,
+      "pa": 1738.26,
+      "apw": 46,
+      "apl": 89,
+      "score": 0.3858,
+      "xw": 5.1111,
+      "strength": 108.38,
+      "luck": 0.8889,
+      "rank": 8
+    },
+    "Butter Boys": {
+      "w": 7,
+      "l": 8,
+      "t": 0,
+      "pf": 1796.4,
+      "pa": 1870.82,
+      "apw": 70,
+      "apl": 65,
+      "score": 0.5174,
+      "xw": 7.7778,
+      "strength": 124.93,
+      "luck": -0.7778,
+      "rank": 4
+    },
+    "The Meatsticks": {
+      "w": 9,
+      "l": 6,
+      "t": 0,
+      "pf": 1860.1,
+      "pa": 1629.18,
+      "apw": 89,
+      "apl": 46,
+      "score": 0.5977,
+      "xw": 9.8889,
+      "strength": 131.41,
+      "luck": -0.8889,
+      "rank": 3
+    },
+    "Trust the process": {
+      "w": 7,
+      "l": 8,
+      "t": 0,
+      "pf": 1667.92,
+      "pa": 1680.9,
+      "apw": 61,
+      "apl": 74,
+      "score": 0.4624,
+      "xw": 6.7778,
+      "strength": 118.19,
+      "luck": 0.2222,
+      "rank": 6
+    },
+    "This sucks": {
+      "w": 3,
+      "l": 12,
+      "t": 0,
+      "pf": 1457.8,
+      "pa": 1773.64,
+      "apw": 41,
+      "apl": 94,
+      "score": 0.289,
+      "xw": 4.5556,
+      "strength": 93.65,
+      "luck": -1.5556,
+      "rank": 10
+    },
+    "KINGS LANDING 🏆": {
+      "w": 10,
+      "l": 5,
+      "t": 0,
+      "pf": 1998.3,
+      "pa": 1781.82,
+      "apw": 98,
+      "apl": 37,
+      "score": 0.6942,
+      "xw": 10.8889,
+      "strength": 146.63,
+      "luck": -0.8889,
+      "rank": 2
+    },
+    "The Rumbling": {
+      "w": 11,
+      "l": 4,
+      "t": 0,
+      "pf": 2110.68,
+      "pa": 1838.22,
+      "apw": 105,
+      "apl": 30,
+      "score": 0.7321,
+      "xw": 11.6667,
+      "strength": 152.85,
+      "luck": -0.6667,
+      "rank": 1
+    }
+  },
+  "optimal": {
+    "Mrs. Facilitator (GOAT)": {
+      "actual": 120.4,
+      "best": 133.46
+    },
+    "Health & Wellness": {
+      "actual": 112.78,
+      "best": 138.58
+    },
+    "The Meatsticks": {
+      "actual": 146.06,
+      "best": 187.04
+    },
+    "Butter Boys": {
+      "actual": 102.0,
+      "best": 119.3
+    },
+    "KINGS LANDING 🏆": {
+      "actual": 165.54,
+      "best": 188.94
+    },
+    "Trust the process": {
+      "actual": 91.68,
+      "best": 125.36
+    },
+    "The Rumbling": {
+      "actual": 126.62,
+      "best": 146.96
+    },
+    "Yugi (2026 League Winner)": {
+      "actual": 105.2,
+      "best": 138.04
+    },
+    "EZ-Bee-Z": {
+      "actual": 128.2,
+      "best": 157.2
+    },
+    "This sucks": {
+      "actual": 58.96,
+      "best": 93.3
+    }
+  },
+  "preview": []
+}
