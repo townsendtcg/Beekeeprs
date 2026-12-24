@@ -10,9 +10,9 @@
       "pa": 1804.46,
       "apw": 46,
       "apl": 89,
-      "score": 0.3797,
+      "score": 0.3825,
       "xw": 5.1111,
-      "strength": 108.82,
+      "strength": 109.18,
       "luck": -0.1111,
       "rank": 9
     },
@@ -24,9 +24,9 @@
       "pa": 1481.34,
       "apw": 61,
       "apl": 74,
-      "score": 0.508,
+      "score": 0.51,
       "xw": 6.7778,
-      "strength": 117.02,
+      "strength": 117.32,
       "luck": 4.2222,
       "rank": 5
     },
@@ -38,13 +38,13 @@
       "pa": 1711.34,
       "apw": 58,
       "apl": 77,
-      "score": 0.4309,
+      "score": 0.4325,
       "xw": 6.4444,
-      "strength": 110.26,
+      "strength": 110.18,
       "luck": -0.4444,
       "rank": 7
     },
-    "Yugi (2026 League Winner)": {
+    "Yugi (2027 League Winner)": {
       "w": 6,
       "l": 9,
       "t": 0,
@@ -52,9 +52,9 @@
       "pa": 1738.26,
       "apw": 46,
       "apl": 89,
-      "score": 0.3858,
+      "score": 0.3856,
       "xw": 5.1111,
-      "strength": 108.38,
+      "strength": 107.4,
       "luck": 0.8889,
       "rank": 8
     },
@@ -66,9 +66,9 @@
       "pa": 1870.82,
       "apw": 70,
       "apl": 65,
-      "score": 0.5174,
+      "score": 0.5203,
       "xw": 7.7778,
-      "strength": 124.93,
+      "strength": 125.98,
       "luck": -0.7778,
       "rank": 4
     },
@@ -80,9 +80,9 @@
       "pa": 1629.18,
       "apw": 89,
       "apl": 46,
-      "score": 0.5977,
+      "score": 0.5976,
       "xw": 9.8889,
-      "strength": 131.41,
+      "strength": 131.36,
       "luck": -0.8889,
       "rank": 3
     },
@@ -94,9 +94,9 @@
       "pa": 1680.9,
       "apw": 61,
       "apl": 74,
-      "score": 0.4624,
+      "score": 0.4605,
       "xw": 6.7778,
-      "strength": 118.19,
+      "strength": 116.83,
       "luck": 0.2222,
       "rank": 6
     },
@@ -108,9 +108,9 @@
       "pa": 1773.64,
       "apw": 41,
       "apl": 94,
-      "score": 0.289,
+      "score": 0.2851,
       "xw": 4.5556,
-      "strength": 93.65,
+      "strength": 90.42,
       "luck": -1.5556,
       "rank": 10
     },
@@ -122,9 +122,9 @@
       "pa": 1781.82,
       "apw": 98,
       "apl": 37,
-      "score": 0.6942,
+      "score": 0.691,
       "xw": 10.8889,
-      "strength": 146.63,
+      "strength": 145.74,
       "luck": -0.8889,
       "rank": 2
     },
@@ -136,9 +136,9 @@
       "pa": 1838.22,
       "apw": 105,
       "apl": 30,
-      "score": 0.7321,
+      "score": 0.7322,
       "xw": 11.6667,
-      "strength": 152.85,
+      "strength": 153.76,
       "luck": -0.6667,
       "rank": 1
     }
@@ -146,7 +146,7 @@
   "optimal": {
     "Mrs. Facilitator (GOAT)": {
       "actual": 120.4,
-      "best": 133.46
+      "best": 142.06
     },
     "Health & Wellness": {
       "actual": 112.78,
@@ -172,7 +172,7 @@
       "actual": 126.62,
       "best": 146.96
     },
-    "Yugi (2026 League Winner)": {
+    "Yugi (2027 League Winner)": {
       "actual": 105.2,
       "best": 138.04
     },
@@ -185,5 +185,46 @@
       "best": 93.3
     }
   },
-  "preview": []
+  "preview": [
+    {
+      "Mrs. Facilitator (GOAT)": {
+        "proj": 109.6,
+        "ml": "+223"
+      },
+      "The Meatsticks": {
+        "proj": 126.6,
+        "ml": "-223"
+      }
+    },
+    {
+      "KINGS LANDING 🏆": {
+        "proj": 142.6,
+        "ml": "+169"
+      },
+      "The Rumbling": {
+        "proj": 153.8,
+        "ml": "-169"
+      }
+    },
+    {
+      "Health & Wellness": {
+        "proj": 116.5,
+        "ml": "+112"
+      },
+      "Butter Boys": {
+        "proj": 118.9,
+        "ml": "-112"
+      }
+    },
+    {
+      "Yugi (2027 League Winner)": {
+        "proj": 96.1,
+        "ml": "+246"
+      },
+      "Trust the process": {
+        "proj": 115.0,
+        "ml": "-246"
+      }
+    }
+  ]
 }
